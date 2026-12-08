@@ -1,0 +1,2113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MPI IPA Kelas 8 — Organisasi Kehidupan</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            bio: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              200: '#bbf7d0',
+              500: '#16a34a',
+              600: '#15803d',
+              700: '#166534',
+              800: '#14532d',
+            },
+            science: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              500: '#0284c7',
+              600: '#0369a1',
+              700: '#075985',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f4f8f6;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    }
+
+    /* Animasi halus untuk interaksi pembelajaran */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .animate-float-slow {
+      animation: floatSlow 3.5s ease-in-out infinite;
+    }
+
+    .touch-card {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .touch-card:active {
+      transform: scale(0.985);
+    }
+
+    /* Custom scrollbar ringan */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #eef4f0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #94a3b8;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #64748b;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-[#f4f8f6] text-slate-800 selection:bg-emerald-200 selection:text-emerald-950">
+
+  <!-- Toast Notifikasi Non-Alert -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- ==================== HALAMAN LOGIN ==================== -->
+  <section id="view-login" class="min-h-screen flex items-center justify-center p-4 sm:p-6 md:p-8 bg-gradient-to-br from-emerald-900 via-teal-800 to-sky-900 relative overflow-hidden">
+    <!-- Dekorasi latar belakang sains -->
+    <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-emerald-400/15 blur-2xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-sky-400/15 blur-2xl pointer-events-none"></div>
+
+    <div class="w-full max-w-4xl bg-white/95 backdrop-blur rounded-3xl shadow-2xl border border-white/60 overflow-hidden grid grid-cols-1 lg:grid-cols-12 relative z-10">
+      <!-- Panel Kiri: Informasi Singkat MPI -->
+      <div class="lg:col-span-5 bg-gradient-to-b from-emerald-700 to-teal-800 text-white p-6 sm:p-8 flex flex-col justify-between">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/15 text-emerald-100 text-xs font-semibold tracking-wide mb-5">
+            <span>🔬</span>
+            <span>IPA KELAS 8 • SEMESTER 1</span>
+          </div>
+          <h1 class="font-display text-2xl sm:text-3xl font-extrabold leading-tight mb-3">
+            Media Pembelajaran Interaktif: Organisasi Kehidupan
+          </h1>
+          <p class="text-emerald-100 text-sm leading-relaxed mb-6">
+            Jelajahi tingkatan organisasi kehidupan, struktur sel dan fungsinya, perbandingan prokariotik &amp; eukariotik, serta sel hewan vs sel tumbuhan di layar PID, tablet, atau laptop.
+          </p>
+
+          <div class="space-y-2.5 text-xs sm:text-sm text-emerald-50">
+            <div class="flex items-center gap-2.5 bg-white/10 rounded-xl p-2.5">
+              <span class="text-base">🧬</span>
+              <span>Materi Infografik Lengkap &amp; Ilustrasi Interaktif</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white/10 rounded-xl p-2.5">
+              <span class="text-base">🎮</span>
+              <span>Game Edukatif 1 Player &amp; 2 Player (Layar PID)</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white/10 rounded-xl p-2.5">
+              <span class="text-base">📝</span>
+              <span>10 Pilihan Ganda, 5 Isian Singkat &amp; Refleksi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-4 border-t border-white/20 text-xs text-emerald-100/90">
+          <p class="font-semibold">Farida Andriana B.S — Guru IPA</p>
+          <p>SMPN 1 Kelumpang Barat</p>
+        </div>
+      </div>
+
+      <!-- Panel Kanan: Form Login Siswa -->
+      <div class="lg:col-span-7 p-6 sm:p-8 md:p-10 flex flex-col justify-center">
+        <div class="mb-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full">
+            Masuk Kelas Interaktif
+          </span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">
+            Selamat Datang, Peneliti Muda!
+          </h2>
+          <p class="text-slate-600 text-sm mt-1">
+            Isi <strong>Nama Siswa</strong> dan <strong>No. Absen</strong> untuk memulai pembelajaran.
+          </p>
+        </div>
+
+        <form id="login-form" class="space-y-4" novalidate>
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-4">
+            <div class="sm:col-span-8">
+              <label for="input-nama" class="block text-sm font-bold text-slate-700 mb-1.5">
+                Nama Siswa <span class="text-rose-600">*</span>
+              </label>
+              <input
+                type="text"
+                id="input-nama"
+                placeholder="Contoh: Aisyah Rahmawati"
+                required
+                class="w-full px-4 py-3.5 rounded-xl border-2 border-slate-200 focus:border-emerald-600 focus:ring-4 focus:ring-emerald-100 outline-none text-base font-medium transition"
+              />
+            </div>
+
+            <div class="sm:col-span-4">
+              <label for="input-absen" class="block text-sm font-bold text-slate-700 mb-1.5">
+                No. Absen <span class="text-rose-600">*</span>
+              </label>
+              <input
+                type="text"
+                id="input-absen"
+                placeholder="Contoh: 05"
+                required
+                class="w-full px-4 py-3.5 rounded-xl border-2 border-slate-200 focus:border-emerald-600 focus:ring-4 focus:ring-emerald-100 outline-none text-base font-medium transition"
+              />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+            <div>
+              <label for="input-kelas" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                Kelas / Rombel <span class="text-slate-400 font-normal">(Opsional)</span>
+              </label>
+              <input
+                type="text"
+                id="input-kelas"
+                placeholder="Contoh: VIII A"
+                class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-sky-600 focus:ring-4 focus:ring-sky-100 outline-none text-sm font-medium transition"
+              />
+            </div>
+
+            <div>
+              <label for="input-player2" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                Nama Pemain 2 <span class="text-slate-400 font-normal">(Opsional untuk PID 2P)</span>
+              </label>
+              <input
+                type="text"
+                id="input-player2"
+                placeholder="Contoh: Bagas Pratama"
+                class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-sky-600 focus:ring-4 focus:ring-sky-100 outline-none text-sm font-medium transition"
+              />
+            </div>
+          </div>
+
+          <p id="login-error" class="hidden text-sm font-semibold text-rose-700 bg-rose-50 border border-rose-200 rounded-xl px-4 py-2.5">
+            Mohon lengkapi Nama Siswa dan No. Absen terlebih dahulu ya!
+          </p>
+
+          <div class="pt-2 flex flex-col sm:flex-row gap-3">
+            <button
+              type="submit"
+              class="flex-1 py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-[0.99] text-white font-bold text-base shadow-lg shadow-emerald-600/25 transition flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <span>Masuk ke Beranda MPI</span>
+              <span>→</span>
+            </button>
+            <button
+              type="button"
+              id="btn-demo-fill"
+              class="py-3.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition cursor-pointer"
+            >
+              Isi Contoh
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== APLIKASI UTAMA (SETELAH LOGIN) ==================== -->
+  <div id="view-main" class="hidden min-h-screen flex-col">
+    <!-- Top Header / Navbar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+      <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+        <!-- Brand & Siswa Aktif -->
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-600 to-teal-600 text-white flex items-center justify-center text-xl shadow-md">
+            🌿
+          </div>
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="font-display font-extrabold text-slate-900 text-base sm:text-lg">
+                Organisasi Kehidupan
+              </span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
+                IPA VIII • Sem 1
+              </span>
+            </div>
+            <p id="header-student-greeting" class="text-xs sm:text-sm text-slate-600 font-medium">
+              Halo, Siswa!
+            </p>
+          </div>
+        </div>
+
+        <!-- Navigasi Utama (Nyaman untuk Touch / PID) -->
+        <nav aria-label="Navigasi Utama" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto max-w-full pb-1 sm:pb-0">
+          <button data-nav="beranda" class="nav-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap cursor-pointer">
+            🏠 Beranda
+          </button>
+          <button data-nav="identitas" class="nav-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap cursor-pointer">
+            👩‍🏫 Identitas
+          </button>
+          <button data-nav="materi" class="nav-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap cursor-pointer">
+            📚 Materi
+          </button>
+          <button data-nav="game" class="nav-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap cursor-pointer">
+            🎮 Game Edukatif
+          </button>
+          <button data-nav="latihan" class="nav-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap cursor-pointer">
+            ✍️ Soal Latihan
+          </button>
+          <button data-nav="refleksi" class="nav-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap cursor-pointer">
+            💡 Refleksi
+          </button>
+        </nav>
+
+        <!-- Tombol Ganti Siswa / Keluar -->
+        <button
+          id="btn-logout"
+          class="px-3.5 py-2 rounded-xl border border-slate-200 hover:bg-rose-50 hover:border-rose-200 hover:text-rose-700 text-slate-600 text-xs sm:text-sm font-semibold transition cursor-pointer"
+        >
+          Ganti Siswa
+        </button>
+      </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-8">
+
+      <!-- ==================== 0. BERANDA RINGKAS ==================== -->
+      <section id="section-beranda" class="page-section space-y-6">
+        <div class="rounded-3xl bg-gradient-to-r from-emerald-700 via-teal-700 to-sky-700 text-white p-6 sm:p-8 shadow-xl relative overflow-hidden">
+          <div class="relative z-10 max-w-3xl">
+            <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-xs font-bold tracking-wide mb-3">
+              SEL: UNIT TERKECIL PENYUSUN MAKHLUK HIDUP
+            </span>
+            <h1 id="beranda-welcome-title" class="font-display text-2xl sm:text-4xl font-extrabold leading-tight mb-3">
+              Selamat Belajar, Siswa!
+            </h1>
+            <p class="text-emerald-50 text-sm sm:text-base leading-relaxed mb-6">
+              Mari pelajari bagaimana kehidupan tersusun mulai dari <strong>Sel → Jaringan → Organ → Sistem Organ → Organisme</strong>, mengenal 12 komponen struktur sel, membedakan sel prokariotik &amp; eukariotik, serta membandingkan sel hewan dan sel tumbuhan.
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <button onclick="navigateTo('materi')" class="px-5 py-3 rounded-xl bg-white text-emerald-800 hover:bg-emerald-50 font-extrabold text-sm sm:text-base shadow transition cursor-pointer">
+                Mulai Belajar Materi →
+              </button>
+              <button onclick="navigateTo('game')" class="px-5 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 font-extrabold text-sm sm:text-base shadow transition cursor-pointer">
+                Main Game (1P / 2P PID)
+              </button>
+              <button onclick="navigateTo('latihan')" class="px-5 py-3 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-sm sm:text-base border border-white/25 transition cursor-pointer">
+                Kerjakan Soal Latihan
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ringkasan Progres & Kartu Menu Cepat -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div onclick="navigateTo('identitas')" class="touch-card cursor-pointer bg-white rounded-2xl p-5 border border-slate-200 shadow-sm hover:border-emerald-400">
+            <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center text-xl mb-3">👩‍🏫</div>
+            <h3 class="font-display font-bold text-slate-900 text-base">Identitas &amp; Tujuan</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">Farida Andriana B.S • SMPN 1 Kelumpang Barat &amp; capaian belajar.</p>
+          </div>
+
+          <div onclick="navigateTo('materi')" class="touch-card cursor-pointer bg-white rounded-2xl p-5 border border-slate-200 shadow-sm hover:border-emerald-400">
+            <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl mb-3">🔬</div>
+            <h3 class="font-display font-bold text-slate-900 text-base">4 Pokok Materi</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">Tingkatan organisasi, struktur sel, prokariotik/eukariotik, hewan vs tumbuhan.</p>
+          </div>
+
+          <div onclick="navigateTo('game')" class="touch-card cursor-pointer bg-white rounded-2xl p-5 border border-slate-200 shadow-sm hover:border-emerald-400">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl mb-3">🏆</div>
+            <h3 class="font-display font-bold text-slate-900 text-base">3 Game Edukatif</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">Adu Cepat, Pilihan Gambar, dan Susun Puzzle (1P &amp; 2P satu layar).</p>
+          </div>
+
+          <div onclick="navigateTo('latihan')" class="touch-card cursor-pointer bg-white rounded-2xl p-5 border border-slate-200 shadow-sm hover:border-emerald-400">
+            <div class="w-11 h-11 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center text-xl mb-3">📊</div>
+            <h3 class="font-display font-bold text-slate-900 text-base">Latihan &amp; Refleksi</h3>
+            <p id="beranda-quiz-status" class="text-xs sm:text-sm text-slate-600 mt-1">10 Pilihan Ganda + 5 Isian Singkat &amp; Refleksi Diri.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 1. IDENTITAS ==================== -->
+      <section id="section-identitas" class="page-section hidden space-y-6">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">
+                Profil Pengembang &amp; Pembelajaran
+              </span>
+              <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+                Identitas Media Pembelajaran Interaktif
+              </h2>
+            </div>
+            <div class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-sky-50 border border-sky-200 text-sky-900 text-sm font-semibold">
+              <span>🏫</span>
+              <span>SMPN 1 Kelumpang Barat</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <p class="text-xs font-bold uppercase text-slate-400">Nama Guru</p>
+                <p class="text-lg font-extrabold text-slate-900 mt-0.5">Farida Andriana B.S</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <p class="text-xs font-bold uppercase text-slate-400">Jabatan / Mata Pelajaran</p>
+                <p class="text-base font-bold text-slate-800 mt-0.5">Guru IPA</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <p class="text-xs font-bold uppercase text-slate-400">Instansi</p>
+                <p class="text-base font-bold text-slate-800 mt-0.5">SMPN 1 Kelumpang Barat</p>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+                <p class="text-xs font-bold uppercase text-emerald-700">Mata Pelajaran &amp; Semester</p>
+                <p class="text-lg font-extrabold text-emerald-950 mt-0.5">IPA Kelas 8 — Semester 1</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-sky-50/70 border border-sky-200">
+                <p class="text-xs font-bold uppercase text-sky-700">Topik Pokok</p>
+                <p class="text-base font-bold text-sky-950 mt-0.5">Organisasi Kehidupan (Sel, Jaringan, Organ, Sistem Organ, Organisme)</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+                <p class="text-xs font-bold uppercase text-amber-700">Peserta Didik Aktif</p>
+                <p id="identitas-siswa-info" class="text-base font-bold text-amber-950 mt-0.5">-</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Capaian / Tujuan Pembelajaran -->
+          <div class="mt-8 pt-6 border-t border-slate-100">
+            <h3 class="font-display text-xl font-extrabold text-slate-900 mb-4 flex items-center gap-2">
+              <span>🎯</span>
+              <span>Capaian &amp; Tujuan Pembelajaran</span>
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-emerald-50/50 border border-emerald-200/80 flex gap-3">
+                <span class="w-7 h-7 rounded-full bg-emerald-600 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+                <p class="text-sm text-slate-700 leading-relaxed">
+                  Mengurutkan dan menjelaskan <strong>tingkatan organisasi kehidupan</strong> mulai dari sel, jaringan, organ, sistem organ, hingga organisme beserta contohnya.
+                </p>
+              </div>
+              <div class="p-4 rounded-2xl bg-emerald-50/50 border border-emerald-200/80 flex gap-3">
+                <span class="w-7 h-7 rounded-full bg-emerald-600 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+                <p class="text-sm text-slate-700 leading-relaxed">
+                  Mengidentifikasi <strong>struktur sel dan fungsinya</strong> (membran sel, sitoplasma, nukleus, nukleolus, RE kasar, RE halus, badan golgi, mitokondria, ribosom, lisosom, vakuola, dan kloroplas).
+                </p>
+              </div>
+              <div class="p-4 rounded-2xl bg-emerald-50/50 border border-emerald-200/80 flex gap-3">
+                <span class="w-7 h-7 rounded-full bg-emerald-600 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+                <p class="text-sm text-slate-700 leading-relaxed">
+                  Membedakan sel <strong>prokariotik dan eukariotik</strong> berdasarkan keberadaan membran inti, organel bermembran, ukuran/kompleksitas, dan contoh organismenya.
+                </p>
+              </div>
+              <div class="p-4 rounded-2xl bg-emerald-50/50 border border-emerald-200/80 flex gap-3">
+                <span class="w-7 h-7 rounded-full bg-emerald-600 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
+                <p class="text-sm text-slate-700 leading-relaxed">
+                  Menganalisis <strong>perbedaan dan persamaan sel hewan dan sel tumbuhan</strong> serta memahami keterkaitan struktur dengan fungsi sesuai kebutuhan organisme.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 2. MATERI (SESUAI INFOGRAFIK) ==================== -->
+      <section id="section-materi" class="page-section hidden space-y-6">
+        <div class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200 shadow-sm">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">
+                Materi Infografik Interaktif
+              </span>
+              <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+                Organisasi Kehidupan &amp; Biologi Sel
+              </h2>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-500 bg-slate-100 px-3.5 py-2 rounded-xl">
+              💡 Klik tab materi atau kartu struktur sel untuk melihat detail penjelasan.
+            </p>
+          </div>
+
+          <!-- Sub-tab Materi -->
+          <div class="flex flex-wrap gap-2 pb-4 border-b border-slate-200">
+            <button data-materi-tab="tingkatan" class="materi-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer">
+              1. Tingkatan Organisasi Kehidupan
+            </button>
+            <button data-materi-tab="struktur" class="materi-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer">
+              2. Struktur Sel &amp; Fungsinya (12 Komponen)
+            </button>
+            <button data-materi-tab="pro-eu" class="materi-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer">
+              3. Prokariotik vs Eukariotik
+            </button>
+            <button data-materi-tab="hewan-tumbuhan" class="materi-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer">
+              4. Sel Hewan vs Sel Tumbuhan
+            </button>
+          </div>
+
+          <!-- SUB-MATERI 1: TINGKATAN ORGANISASI KEHIDUPAN -->
+          <div id="materi-tingkatan" class="materi-panel pt-6 space-y-6">
+            <div class="bg-gradient-to-r from-sky-50 to-emerald-50 border border-emerald-200 rounded-2xl p-5">
+              <h3 class="font-display text-lg sm:text-xl font-extrabold text-slate-900 mb-2">
+                Alur Bertingkat Organisasi Kehidupan
+              </h3>
+              <p class="text-sm text-slate-700 leading-relaxed">
+                <strong>Sel</strong> adalah unit terkecil penyusun makhluk hidup. Sel-sel yang memiliki bentuk dan fungsi sama akan bekerja sama membentuk <strong>jaringan</strong>, beberapa jaringan bekerja sama membentuk <strong>organ</strong>, berbagai organ saling berkoordinasi membentuk <strong>sistem organ</strong>, dan seluruh sistem organ membentuk satu <strong>organisme</strong> utuh.
+              </p>
+            </div>
+
+            <!-- Bagan Alur 5 Tingkat -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 items-stretch">
+              <div onclick="selectTingkatanDetail(0)" class="tingkatan-card cursor-pointer rounded-2xl p-4 bg-sky-600 text-white shadow-md hover:scale-[1.02] transition">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-extrabold uppercase bg-white/20 px-2.5 py-0.5 rounded-full">Tingkat 1</span>
+                  <span class="text-2xl">🧫</span>
+                </div>
+                <h4 class="font-display font-extrabold text-lg">SEL</h4>
+                <p class="text-xs text-sky-100 mt-1">Unit struktural &amp; fungsional terkecil makhluk hidup.</p>
+                <p class="text-[11px] font-bold mt-3 text-sky-200">Contoh: Sel otot polos, sel epitel</p>
+              </div>
+
+              <div onclick="selectTingkatanDetail(1)" class="tingkatan-card cursor-pointer rounded-2xl p-4 bg-emerald-600 text-white shadow-md hover:scale-[1.02] transition">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-extrabold uppercase bg-white/20 px-2.5 py-0.5 rounded-full">Tingkat 2</span>
+                  <span class="text-2xl">🧵</span>
+                </div>
+                <h4 class="font-display font-extrabold text-lg">JARINGAN</h4>
+                <p class="text-xs text-emerald-100 mt-1">Kumpulan sel sejenis yang memiliki fungsi tertentu.</p>
+                <p class="text-[11px] font-bold mt-3 text-emerald-200">Contoh: Jaringan otot, xilem</p>
+              </div>
+
+              <div onclick="selectTingkatanDetail(2)" class="tingkatan-card cursor-pointer rounded-2xl p-4 bg-amber-600 text-white shadow-md hover:scale-[1.02] transition">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-extrabold uppercase bg-white/20 px-2.5 py-0.5 rounded-full">Tingkat 3</span>
+                  <span class="text-2xl">🫀</span>
+                </div>
+                <h4 class="font-display font-extrabold text-lg">ORGAN</h4>
+                <p class="text-xs text-amber-100 mt-1">Kumpulan berbagai jaringan yang menjalankan tugas spesifik.</p>
+                <p class="text-[11px] font-bold mt-3 text-amber-200">Contoh: Lambung, jantung, daun</p>
+              </div>
+
+              <div onclick="selectTingkatanDetail(3)" class="tingkatan-card cursor-pointer rounded-2xl p-4 bg-purple-700 text-white shadow-md hover:scale-[1.02] transition">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-extrabold uppercase bg-white/20 px-2.5 py-0.5 rounded-full">Tingkat 4</span>
+                  <span class="text-2xl">🔄</span>
+                </div>
+                <h4 class="font-display font-extrabold text-lg">SISTEM ORGAN</h4>
+                <p class="text-xs text-purple-100 mt-1">Gabungan organ yang bekerja sama mendukung fungsi tubuh.</p>
+                <p class="text-[11px] font-bold mt-3 text-purple-200">Contoh: Sistem pencernaan, peredaran darah</p>
+              </div>
+
+              <div onclick="selectTingkatanDetail(4)" class="tingkatan-card cursor-pointer rounded-2xl p-4 bg-lime-700 text-white shadow-md hover:scale-[1.02] transition">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-extrabold uppercase bg-white/20 px-2.5 py-0.5 rounded-full">Tingkat 5</span>
+                  <span class="text-2xl">🐾</span>
+                </div>
+                <h4 class="font-display font-extrabold text-lg">ORGANISME</h4>
+                <p class="text-xs text-lime-100 mt-1">Individu makhluk hidup utuh hasil kerja sama sistem organ.</p>
+                <p class="text-[11px] font-bold mt-3 text-lime-200">Contoh: Kucing, pohon mangga, manusia</p>
+              </div>
+            </div>
+
+            <!-- Panel Penjelasan Detail Tingkatan -->
+            <div id="tingkatan-detail-box" class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+                <h4 id="tingkatan-detail-title" class="font-display text-lg font-extrabold text-slate-900">
+                  Sel — Unit Terkecil Penyusun Makhluk Hidup
+                </h4>
+                <span id="tingkatan-detail-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-sky-100 text-sky-800 self-start">
+                  Urutan 1 dari 5
+                </span>
+              </div>
+              <p id="tingkatan-detail-desc" class="text-sm text-slate-700 leading-relaxed mb-3"></p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <span class="font-bold text-emerald-700">Contoh pada Hewan/Manusia: </span>
+                  <span id="tingkatan-detail-hewan" class="text-slate-700"></span>
+                </div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200">
+                  <span class="font-bold text-lime-700">Contoh pada Tumbuhan: </span>
+                  <span id="tingkatan-detail-tumbuhan" class="text-slate-700"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUB-MATERI 2: STRUKTUR SEL & FUNGSINYA (12 KOMPONEN) -->
+          <div id="materi-struktur" class="materi-panel hidden pt-6 space-y-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <!-- Ilustrasi Vektor Sel Interaktif -->
+              <div class="lg:col-span-5 bg-gradient-to-b from-slate-50 to-emerald-50/60 border border-slate-200 rounded-2xl p-5 flex flex-col items-center">
+                <h3 class="font-display font-extrabold text-slate-900 text-lg mb-1 text-center">
+                  Diagram Konseptual Sel &amp; Organel
+                </h3>
+                <p class="text-xs text-slate-500 text-center mb-4">
+                  Klik nomor/area pada diagram atau pilih kartu di samping untuk meninjau fungsi.
+                </p>
+
+                <!-- SVG Ilustrasi Sel -->
+                <svg viewBox="0 0 360 320" class="w-full max-w-[340px] h-auto drop-shadow-md" role="img" aria-label="Ilustrasi struktur sel dan organel">
+                  <!-- Dinding luar tipis / membran sel -->
+                  <ellipse cx="180" cy="160" rx="156" ry="132" fill="#e0f2fe" stroke="#0284c7" stroke-width="6" />
+                  <!-- Sitoplasma -->
+                  <ellipse cx="180" cy="160" rx="144" ry="120" fill="#f0fdf4" stroke="#86efac" stroke-width="2" />
+
+                  <!-- Nukleus (#3) & Nukleolus (#4) -->
+                  <g onclick="selectOrganelle(3)" class="cursor-pointer">
+                    <circle cx="155" cy="135" r="42" fill="#9333ea" stroke="#581c87" stroke-width="3" />
+                    <circle cx="164" cy="128" r="14" fill="#f0abfc" stroke="#701a75" stroke-width="2" />
+                    <text x="142" y="162" fill="#ffffff" font-size="11" font-weight="bold">3: Inti</text>
+                    <text x="157" y="132" fill="#3b0764" font-size="10" font-weight="bold">4</text>
+                  </g>
+
+                  <!-- Membran Sel (#1) -->
+                  <g onclick="selectOrganelle(1)" class="cursor-pointer">
+                    <circle cx="44" cy="96" r="14" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+                    <text x="40" y="100" fill="#ffffff" font-size="11" font-weight="bold">1</text>
+                  </g>
+
+                  <!-- Sitoplasma (#2) -->
+                  <g onclick="selectOrganelle(2)" class="cursor-pointer">
+                    <circle cx="88" cy="215" r="14" fill="#ea580c" stroke="#ffffff" stroke-width="2" />
+                    <text x="84" y="219" fill="#ffffff" font-size="11" font-weight="bold">2</text>
+                  </g>
+
+                  <!-- RE Kasar (#5) -->
+                  <g onclick="selectOrganelle(5)" class="cursor-pointer">
+                    <path d="M204 102 Q232 94 242 114 Q216 122 204 130 Q235 124 246 142" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" />
+                    <circle cx="248" cy="108" r="13" fill="#2563eb" stroke="#ffffff" stroke-width="2" />
+                    <text x="244" y="112" fill="#ffffff" font-size="11" font-weight="bold">5</text>
+                  </g>
+
+                  <!-- RE Halus (#6) -->
+                  <g onclick="selectOrganelle(6)" class="cursor-pointer">
+                    <path d="M214 156 Q244 150 250 168 Q222 174 214 184" fill="none" stroke="#0ea5e9" stroke-width="6" stroke-linecap="round" />
+                    <circle cx="256" cy="166" r="13" fill="#0ea5e9" stroke="#ffffff" stroke-width="2" />
+                    <text x="252" y="170" fill="#ffffff" font-size="11" font-weight="bold">6</text>
+                  </g>
+
+                  <!-- Badan Golgi (#7) -->
+                  <g onclick="selectOrganelle(7)" class="cursor-pointer">
+                    <path d="M192 206 Q216 198 232 208 M196 216 Q220 208 236 218 M200 226 Q224 218 240 228" fill="none" stroke="#ec4899" stroke-width="5" stroke-linecap="round" />
+                    <circle cx="246" cy="216" r="13" fill="#db2777" stroke="#ffffff" stroke-width="2" />
+                    <text x="242" y="220" fill="#ffffff" font-size="11" font-weight="bold">7</text>
+                  </g>
+
+                  <!-- Mitokondria (#8) -->
+                  <g onclick="selectOrganelle(8)" class="cursor-pointer">
+                    <ellipse cx="148" cy="236" rx="28" ry="15" fill="#f97316" stroke="#9a3412" stroke-width="2.5" />
+                    <path d="M130 236 Q138 226 146 236 Q154 246 164 236" fill="none" stroke="#fef08a" stroke-width="2.5" />
+                    <circle cx="182" cy="246" r="13" fill="#ea580c" stroke="#ffffff" stroke-width="2" />
+                    <text x="178" y="250" fill="#ffffff" font-size="11" font-weight="bold">8</text>
+                  </g>
+
+                  <!-- Ribosom (#9) -->
+                  <g onclick="selectOrganelle(9)" class="cursor-pointer">
+                    <circle cx="112" cy="104" r="4" fill="#0f766e" />
+                    <circle cx="122" cy="96" r="4" fill="#0f766e" />
+                    <circle cx="104" cy="115" r="4" fill="#0f766e" />
+                    <circle cx="102" cy="94" r="13" fill="#0d9488" stroke="#ffffff" stroke-width="2" />
+                    <text x="98" y="98" fill="#ffffff" font-size="11" font-weight="bold">9</text>
+                  </g>
+
+                  <!-- Lisosom (#10) -->
+                  <g onclick="selectOrganelle(10)" class="cursor-pointer">
+                    <circle cx="116" cy="186" r="12" fill="#e11d48" stroke="#881337" stroke-width="2" />
+                    <text x="109" y="190" fill="#ffffff" font-size="10" font-weight="bold">10</text>
+                  </g>
+
+                  <!-- Vakuola (#11) -->
+                  <g onclick="selectOrganelle(11)" class="cursor-pointer">
+                    <ellipse cx="268" cy="136" rx="18" ry="13" fill="#38bdf8" stroke="#0369a1" stroke-width="2" />
+                    <text x="261" y="140" fill="#0f172a" font-size="10" font-weight="bold">11</text>
+                  </g>
+
+                  <!-- Kloroplas (#12) -->
+                  <g onclick="selectOrganelle(12)" class="cursor-pointer">
+                    <ellipse cx="76" cy="152" rx="22" ry="12" fill="#22c55e" stroke="#14532d" stroke-width="2" />
+                    <line x1="68" y1="147" x2="68" y2="157" stroke="#dcfce7" stroke-width="2" />
+                    <line x1="76" y1="147" x2="76" y2="157" stroke="#dcfce7" stroke-width="2" />
+                    <line x1="84" y1="147" x2="84" y2="157" stroke="#dcfce7" stroke-width="2" />
+                    <circle cx="58" cy="166" r="13" fill="#15803d" stroke="#ffffff" stroke-width="2" />
+                    <text x="51" y="170" fill="#ffffff" font-size="10" font-weight="bold">12</text>
+                  </g>
+                </svg>
+
+                <!-- Kartu Detail Struktur Terpilih -->
+                <div id="organelle-detail-card" class="w-full mt-4 p-4 rounded-2xl bg-white border-2 border-emerald-500 shadow-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span id="organelle-badge" class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">
+                      Komponen #1
+                    </span>
+                    <span id="organelle-tag" class="text-xs font-semibold text-slate-500">Struktur Sel</span>
+                  </div>
+                  <h4 id="organelle-title" class="font-display text-lg font-extrabold text-slate-900 mt-2">
+                    Membran Sel
+                  </h4>
+                  <p id="organelle-func" class="text-sm font-semibold text-emerald-700 mt-0.5">
+                    Mengatur keluar-masuk zat
+                  </p>
+                  <p id="organelle-desc" class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed"></p>
+                </div>
+              </div>
+
+              <!-- Daftar 12 Komponen Struktur Sel -->
+              <div id="organelle-list-grid" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+            </div>
+          </div>
+
+          <!-- SUB-MATERI 3: PROKARIOTIK VS EUKARIOTIK -->
+          <div id="materi-pro-eu" class="materi-panel hidden pt-6 space-y-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <!-- Prokariotik -->
+              <div class="rounded-2xl border-2 border-amber-300 bg-amber-50/50 p-5 sm:p-6 space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-display text-xl font-extrabold text-amber-950">PROKARIOTIK</h3>
+                  <span class="px-3 py-1 rounded-full bg-amber-200 text-amber-950 text-xs font-bold">Tanpa Inti Sejati</span>
+                </div>
+                <p class="text-sm text-slate-700 leading-relaxed">
+                  Sel yang <strong>tidak memiliki inti sel sejati</strong> (materi genetik/DNA berupa <strong>nukleoid</strong> yang tidak dibungkus membran inti), <strong>tidak ada organel bermembran</strong>, berukuran umumnya lebih kecil dan sederhana, serta memiliki <strong>ribosom</strong> (dan dinding sel pada bakteri).
+                </p>
+                <ul class="space-y-2 text-sm text-slate-800">
+                  <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span><span>DNA/nukleoid tidak dibungkus membran inti</span></li>
+                  <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span><span>Tidak memiliki organel bermembran</span></li>
+                  <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span><span>Ukuran umumnya lebih kecil dan lebih sederhana</span></li>
+                  <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span><span>Memiliki ribosom; bakteri memiliki dinding sel</span></li>
+                </ul>
+                <div class="p-3.5 rounded-xl bg-white border border-amber-200 text-sm">
+                  <span class="font-bold text-amber-900">Contoh: </span>
+                  <span class="text-slate-700">Bakteri, Archaea</span>
+                </div>
+              </div>
+
+              <!-- Eukariotik -->
+              <div class="rounded-2xl border-2 border-sky-300 bg-sky-50/50 p-5 sm:p-6 space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-display text-xl font-extrabold text-sky-950">EUKARIOTIK</h3>
+                  <span class="px-3 py-1 rounded-full bg-sky-200 text-sky-950 text-xs font-bold">Inti Bermembran</span>
+                </div>
+                <p class="text-sm text-slate-700 leading-relaxed">
+                  Sel yang <strong>memiliki inti sel yang dibungkus membran</strong> serta <strong>memiliki organel bermembran</strong> (seperti mitokondria, RE, badan golgi, dan lainnya), dengan ukuran umumnya lebih besar dan lebih kompleks.
+                </p>
+                <ul class="space-y-2 text-sm text-slate-800">
+                  <li class="flex items-start gap-2"><span class="text-sky-600 font-bold">✓</span><span>Memiliki inti sel yang dibungkus membran</span></li>
+                  <li class="flex items-start gap-2"><span class="text-sky-600 font-bold">✓</span><span>Memiliki organel bermembran</span></li>
+                  <li class="flex items-start gap-2"><span class="text-sky-600 font-bold">✓</span><span>Ukuran umumnya lebih besar dan lebih kompleks</span></li>
+                </ul>
+                <div class="p-3.5 rounded-xl bg-white border border-sky-200 text-sm">
+                  <span class="font-bold text-sky-900">Contoh: </span>
+                  <span class="text-slate-700">Hewan, Tumbuhan, Jamur, Protista</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Catatan Penting Sesuai Infografik -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white flex flex-col sm:flex-row items-start sm:items-center gap-3 shadow-md">
+              <span class="text-2xl">💡</span>
+              <div>
+                <p class="font-extrabold text-sm sm:text-base">INGAT!</p>
+                <p class="text-sm text-emerald-50">Sel hewan dan sel tumbuhan sama-sama <strong>eukariotik</strong>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUB-MATERI 4: SEL HEWAN VS SEL TUMBUHAN -->
+          <div id="materi-hewan-tumbuhan" class="materi-panel hidden pt-6 space-y-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <!-- Sel Hewan -->
+              <div class="rounded-2xl border-2 border-orange-200 bg-orange-50/40 p-5 sm:p-6 space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-display text-xl font-extrabold text-orange-950">SEL HEWAN</h3>
+                  <span class="text-2xl">🐾</span>
+                </div>
+                <p class="text-sm text-slate-700">
+                  Bentuk lebih <strong>fleksibel (tidak kaku)</strong> dan beragam sesuai fungsinya.
+                </p>
+                <ul class="space-y-2.5 text-sm text-slate-800">
+                  <li class="flex items-start gap-2"><span class="text-orange-600 font-bold">•</span><span><strong>Tanpa dinding sel</strong> sehingga bentuk lebih fleksibel</span></li>
+                  <li class="flex items-start gap-2"><span class="text-orange-600 font-bold">•</span><span><strong>Tanpa kloroplas</strong> (tidak melakukan fotosintesis)</span></li>
+                  <li class="flex items-start gap-2"><span class="text-orange-600 font-bold">•</span><span><strong>Vakuola kecil</strong> (dapat berjumlah beberapa)</span></li>
+                  <li class="flex items-start gap-2"><span class="text-orange-600 font-bold">•</span><span>Umumnya ada <strong>sentriol</strong> (membantu proses pembelahan sel)</span></li>
+                </ul>
+              </div>
+
+              <!-- Sel Tumbuhan -->
+              <div class="rounded-2xl border-2 border-lime-300 bg-lime-50/50 p-5 sm:p-6 space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-display text-xl font-extrabold text-lime-950">SEL TUMBUHAN</h3>
+                  <span class="text-2xl">🌱</span>
+                </div>
+                <p class="text-sm text-slate-700">
+                  Bentuk lebih <strong>kaku (segi)</strong>, memberi bentuk dan mendukung fotosintesis.
+                </p>
+                <ul class="space-y-2.5 text-sm text-slate-800">
+                  <li class="flex items-start gap-2"><span class="text-lime-700 font-bold">•</span><span>Memiliki <strong>dinding sel (selulosa)</strong>: memberi bentuk dan perlindungan</span></li>
+                  <li class="flex items-start gap-2"><span class="text-lime-700 font-bold">•</span><span>Memiliki <strong>kloroplas</strong>: tempat fotosintesis</span></li>
+                  <li class="flex items-start gap-2"><span class="text-lime-700 font-bold">•</span><span>Memiliki <strong>vakuola sentral besar</strong>: menyimpan air dan membantu menjaga kekakuan sel</span></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Persamaan Keduanya -->
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 sm:p-6 space-y-4">
+              <h4 class="font-display text-lg font-extrabold text-emerald-950 flex items-center gap-2">
+                <span>🤝</span>
+                <span>Persamaan Sel Hewan &amp; Sel Tumbuhan</span>
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3.5 py-1.5 rounded-full bg-white border border-emerald-200 text-xs sm:text-sm font-bold text-emerald-900">Membran sel</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white border border-emerald-200 text-xs sm:text-sm font-bold text-emerald-900">Sitoplasma</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white border border-emerald-200 text-xs sm:text-sm font-bold text-emerald-900">Inti sel</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white border border-emerald-200 text-xs sm:text-sm font-bold text-emerald-900">Mitokondria</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white border border-emerald-200 text-xs sm:text-sm font-bold text-emerald-900">Ribosom</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white border border-emerald-200 text-xs sm:text-sm font-bold text-emerald-900">RE (Retikulum Endoplasma)</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white border border-emerald-200 text-xs sm:text-sm font-bold text-emerald-900">Badan Golgi</span>
+              </div>
+              <p class="text-sm font-semibold text-slate-800 bg-white p-3.5 rounded-xl border border-emerald-200/80">
+                💡 Pesan Kunci: <em>Struktur yang berbeda mendukung fungsi sel sesuai kebutuhan organisme.</em>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 3. GAME EDUKATIF (1P & 2P LAYAR PID) ==================== -->
+      <section id="section-game" class="page-section hidden space-y-6">
+        <div class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200 shadow-sm space-y-6">
+          <!-- Header Game & Mode 1P / 2P PID -->
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-slate-200">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-100 text-amber-900">
+                Arena Permainan Interaktif PID
+              </span>
+              <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+                Game Edukatif Organisasi Kehidupan
+              </h2>
+            </div>
+
+            <!-- Toggle 1 Player vs 2 Player (Satu Layar PID) -->
+            <div class="bg-slate-100 p-1.5 rounded-2xl inline-flex items-center gap-1.5 self-start lg:self-auto">
+              <button id="mode-1p-btn" onclick="setGamePlayerMode(1)" class="px-4 py-2.5 rounded-xl text-sm font-extrabold transition cursor-pointer">
+                👤 1 Player
+              </button>
+              <button id="mode-2p-btn" onclick="setGamePlayerMode(2)" class="px-4 py-2.5 rounded-xl text-sm font-extrabold transition cursor-pointer">
+                👥 2 Player (Layar PID)
+              </button>
+            </div>
+          </div>
+
+          <!-- Papan Skor & Kontrol Pemain (Terutama untuk 2P di satu layar PID) -->
+          <div id="game-scoreboard" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Skor Pemain 1 -->
+            <div id="p1-score-card" class="rounded-2xl p-4 border-2 border-sky-400 bg-sky-50/70 flex items-center justify-between transition">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-sky-600"></span>
+                  <span id="p1-label" class="font-display font-extrabold text-sky-950 text-base sm:text-lg">Pemain 1</span>
+                </div>
+                <p id="p1-status-text" class="text-xs text-sky-700 font-semibold mt-0.5">Siap bermain</p>
+              </div>
+              <div class="text-right">
+                <span class="text-[11px] font-bold uppercase text-sky-600 block">Skor</span>
+                <span id="p1-score" class="font-display text-2xl sm:text-3xl font-extrabold text-sky-900">0</span>
+              </div>
+            </div>
+
+            <!-- Skor Pemain 2 (Tampil saat Mode 2 Player) -->
+            <div id="p2-score-card" class="hidden rounded-2xl p-4 border-2 border-rose-400 bg-rose-50/70 flex items-center justify-between transition">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-rose-600"></span>
+                  <span id="p2-label" class="font-display font-extrabold text-rose-950 text-base sm:text-lg">Pemain 2</span>
+                </div>
+                <p id="p2-status-text" class="text-xs text-rose-700 font-semibold mt-0.5">Siap adu cepat di layar PID</p>
+              </div>
+              <div class="text-right">
+                <span class="text-[11px] font-bold uppercase text-rose-600 block">Skor</span>
+                <span id="p2-score" class="font-display text-2xl sm:text-3xl font-extrabold text-rose-900">0</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pemilih 3 Mini-Game -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <button data-game-tab="speed" onclick="switchGameTab('speed')" class="game-tab-btn p-4 rounded-2xl border-2 text-left transition cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="text-2xl">⚡</span>
+                <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">Game 1</span>
+              </div>
+              <h3 class="font-display font-extrabold text-base sm:text-lg text-slate-900 mt-2">Adu Cepat</h3>
+              <p class="text-xs text-slate-600 mt-0.5">Jawab pertanyaan konsep sel &amp; organisasi kehidupan secepatnya!</p>
+            </button>
+
+            <button data-game-tab="visual" onclick="switchGameTab('visual')" class="game-tab-btn p-4 rounded-2xl border-2 text-left transition cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="text-2xl">🖼️</span>
+                <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">Game 2</span>
+              </div>
+              <h3 class="font-display font-extrabold text-base sm:text-lg text-slate-900 mt-2">Pilihan Gambar</h3>
+              <p class="text-xs text-slate-600 mt-0.5">Cocokkan ciri/fungsi dengan kartu ilustrasi struktur &amp; jenis sel.</p>
+            </button>
+
+            <button data-game-tab="puzzle" onclick="switchGameTab('puzzle')" class="game-tab-btn p-4 rounded-2xl border-2 text-left transition cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="text-2xl">🧩</span>
+                <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-800">Game 3</span>
+              </div>
+              <h3 class="font-display font-extrabold text-base sm:text-lg text-slate-900 mt-2">Susun Puzzle</h3>
+              <p class="text-xs text-slate-600 mt-0.5">Susun urutan tingkatan kehidupan &amp; pasang pasangan struktur sel.</p>
+            </button>
+          </div>
+
+          <!-- ==================== MINI-GAME 1: ADU CEPAT ==================== -->
+          <div id="game-panel-speed" class="game-panel rounded-3xl bg-slate-50 border border-slate-200 p-5 sm:p-6 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 class="font-display text-xl font-extrabold text-slate-900">⚡ Adu Cepat (Speed Quiz)</h3>
+                <p id="speed-round-info" class="text-xs sm:text-sm text-slate-600">Ronde 1 dari 6</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <span id="speed-timer-badge" class="px-4 py-2 rounded-xl bg-amber-500 text-white font-display font-extrabold text-sm sm:text-base shadow">
+                  ⏱️ 12s
+                </span>
+                <button onclick="initSpeedGame()" class="px-4 py-2 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 font-bold text-xs sm:text-sm transition cursor-pointer">
+                  Ulangi Ronde
+                </button>
+              </div>
+            </div>
+
+            <!-- Baris Tombol Klaim Giliran untuk Mode 2 Player di Layar PID -->
+            <div id="speed-2p-buzzer" class="hidden grid-cols-2 gap-3">
+              <button id="speed-buzz-p1" onclick="claimSpeedTurn(1)" class="py-3.5 px-4 rounded-2xl bg-sky-600 hover:bg-sky-700 text-white font-display font-extrabold text-sm sm:text-base shadow transition cursor-pointer">
+                🔵 Klaim Jawab — Pemain 1
+              </button>
+              <button id="speed-buzz-p2" onclick="claimSpeedTurn(2)" class="py-3.5 px-4 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-display font-extrabold text-sm sm:text-base shadow transition cursor-pointer">
+                🔴 Klaim Jawab — Pemain 2
+              </button>
+            </div>
+
+            <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+              <p id="speed-question-text" class="font-display text-lg sm:text-xl font-extrabold text-slate-900 leading-snug"></p>
+            </div>
+
+            <div id="speed-options" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+
+            <div id="speed-feedback" class="hidden p-4 rounded-2xl text-sm font-semibold"></div>
+          </div>
+
+          <!-- ==================== MINI-GAME 2: PILIHAN GAMBAR ==================== -->
+          <div id="game-panel-visual" class="game-panel hidden rounded-3xl bg-slate-50 border border-slate-200 p-5 sm:p-6 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 class="font-display text-xl font-extrabold text-slate-900">🖼️ Pilihan Gambar (Visual Match)</h3>
+                <p id="visual-round-info" class="text-xs sm:text-sm text-slate-600">Tantangan 1 dari 5</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <span id="visual-turn-badge" class="px-3.5 py-2 rounded-xl bg-emerald-100 text-emerald-900 font-bold text-xs sm:text-sm">
+                  Giliran: Pemain 1
+                </span>
+                <button onclick="initVisualGame()" class="px-4 py-2 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 font-bold text-xs sm:text-sm transition cursor-pointer">
+                  Acak Ulang
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-5 border-2 border-emerald-200">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700">Petunjuk Struktur / Ciri Sel:</span>
+              <p id="visual-prompt-text" class="font-display text-lg sm:text-xl font-extrabold text-slate-900 mt-1"></p>
+            </div>
+
+            <div id="visual-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+
+            <div id="visual-feedback" class="hidden p-4 rounded-2xl text-sm font-semibold"></div>
+          </div>
+
+          <!-- ==================== MINI-GAME 3: SUSUN PUZZLE ==================== -->
+          <div id="game-panel-puzzle" class="game-panel hidden rounded-3xl bg-slate-50 border border-slate-200 p-5 sm:p-6 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 class="font-display text-xl font-extrabold text-slate-900">🧩 Susun Puzzle Tingkatan Kehidupan</h3>
+                <p class="text-xs sm:text-sm text-slate-600">
+                  Klik potongan puzzle di bank bawah untuk menyusun urutan dari <strong>terkecil ke terbesar</strong>.
+                </p>
+              </div>
+              <div class="flex items-center gap-2">
+                <span id="puzzle-turn-badge" class="px-3.5 py-2 rounded-xl bg-purple-100 text-purple-900 font-bold text-xs sm:text-sm">
+                  Giliran: Pemain 1
+                </span>
+                <button onclick="initPuzzleGame()" class="px-4 py-2 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 font-bold text-xs sm:text-sm transition cursor-pointer">
+                  Reset Puzzle
+                </button>
+              </div>
+            </div>
+
+            <!-- Slot Urutan 1 s.d 5 -->
+            <div id="puzzle-slots" class="grid grid-cols-1 sm:grid-cols-5 gap-3"></div>
+
+            <!-- Bank Potongan Puzzle Acak -->
+            <div>
+              <p class="text-xs font-extrabold uppercase text-slate-500 mb-2.5">Potongan Puzzle (Klik untuk menempatkan)</p>
+              <div id="puzzle-pool" class="grid grid-cols-1 sm:grid-cols-5 gap-3"></div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <button onclick="checkPuzzleOrder()" class="px-6 py-3 rounded-xl bg-purple-700 hover:bg-purple-800 text-white font-extrabold text-sm sm:text-base shadow transition cursor-pointer">
+                Periksa Susunan Puzzle ✓
+              </button>
+              <button onclick="clearPuzzleSlots()" class="px-4 py-3 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 font-bold text-sm transition cursor-pointer">
+                Kosongkan Slot
+              </button>
+            </div>
+
+            <div id="puzzle-feedback" class="hidden p-4 rounded-2xl text-sm font-semibold"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 4. SOAL LATIHAN (10 PILGAN + 5 ISIAN) ==================== -->
+      <section id="section-latihan" class="page-section hidden space-y-6">
+        <div class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200 shadow-sm space-y-6">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 border-b border-slate-200">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-purple-100 text-purple-800">
+                Evaluasi Pemahaman • 15 Soal
+              </span>
+              <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+                Soal Latihan Organisasi Kehidupan
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                Terdiri dari <strong>10 Soal Pilihan Ganda</strong> dan <strong>5 Soal Isian Singkat</strong> dengan penilaian otomatis &amp; pembahasan.
+              </p>
+            </div>
+
+            <!-- Ringkasan Nilai Akhir -->
+            <div id="quiz-score-banner" class="hidden rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-5 py-3.5 shadow-md">
+              <p class="text-xs font-bold uppercase text-emerald-100">Nilai Akhir Kamu</p>
+              <p id="quiz-score-text" class="font-display text-2xl font-extrabold">0 / 15</p>
+            </div>
+          </div>
+
+          <!-- Bagian A: 10 Pilihan Ganda -->
+          <div class="space-y-4">
+            <h3 class="font-display text-xl font-extrabold text-slate-900 flex items-center gap-2">
+              <span class="w-8 h-8 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center text-sm font-extrabold">A</span>
+              <span>Pilihan Ganda (10 Soal)</span>
+            </h3>
+            <div id="mcq-container" class="space-y-4"></div>
+          </div>
+
+          <!-- Bagian B: 5 Isian Singkat -->
+          <div class="space-y-4 pt-4 border-t border-slate-200">
+            <h3 class="font-display text-xl font-extrabold text-slate-900 flex items-center gap-2">
+              <span class="w-8 h-8 rounded-xl bg-sky-100 text-sky-800 flex items-center justify-center text-sm font-extrabold">B</span>
+              <span>Isian Singkat (5 Soal)</span>
+            </h3>
+            <div id="short-container" class="space-y-4"></div>
+          </div>
+
+          <!-- Tombol Koreksi & Reset Latihan -->
+          <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-slate-200">
+            <button onclick="gradeQuiz()" class="px-7 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-extrabold text-base shadow-lg shadow-emerald-600/20 transition cursor-pointer">
+              Koreksi &amp; Hitung Nilai ✓
+            </button>
+            <button onclick="resetQuiz()" class="px-5 py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm sm:text-base transition cursor-pointer">
+              Reset Jawaban
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 5. REFLEKSI DIRI ==================== -->
+      <section id="section-refleksi" class="page-section hidden space-y-6">
+        <div class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200 shadow-sm space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-teal-100 text-teal-800">
+              Jurnal Refleksi Belajar
+            </span>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+              Refleksi Pemahaman Organisasi Kehidupan
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">
+              Renungkan kembali apa yang telah kamu pelajari tentang sel, jaringan, organ, sistem organ, organisme, serta perbedaan sel hewan dan sel tumbuhan.
+            </p>
+          </div>
+
+          <!-- Skala Pemahaman / Emosi Belajar -->
+          <div>
+            <label class="block text-sm font-bold text-slate-800 mb-2">
+              Bagaimana perasaan &amp; tingkat pemahamanmu setelah mempelajari topik ini?
+            </label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <button type="button" data-mood="Sangat Paham & Antusias" onclick="selectMood(this)" class="mood-btn p-3.5 rounded-2xl border-2 border-slate-200 hover:border-emerald-400 text-left transition cursor-pointer">
+                <span class="text-2xl block mb-1">🤩</span>
+                <span class="text-xs sm:text-sm font-bold text-slate-800">Sangat Paham &amp; Antusias</span>
+              </button>
+              <button type="button" data-mood="Cukup Paham" onclick="selectMood(this)" class="mood-btn p-3.5 rounded-2xl border-2 border-slate-200 hover:border-emerald-400 text-left transition cursor-pointer">
+                <span class="text-2xl block mb-1">😊</span>
+                <span class="text-xs sm:text-sm font-bold text-slate-800">Cukup Paham</span>
+              </button>
+              <button type="button" data-mood="Masih Perlu Diulang" onclick="selectMood(this)" class="mood-btn p-3.5 rounded-2xl border-2 border-slate-200 hover:border-emerald-400 text-left transition cursor-pointer">
+                <span class="text-2xl block mb-1">🤔</span>
+                <span class="text-xs sm:text-sm font-bold text-slate-800">Masih Perlu Diulang</span>
+              </button>
+              <button type="button" data-mood="Butuh Bantuan Guru" onclick="selectMood(this)" class="mood-btn p-3.5 rounded-2xl border-2 border-slate-200 hover:border-emerald-400 text-left transition cursor-pointer">
+                <span class="text-2xl block mb-1">🙋</span>
+                <span class="text-xs sm:text-sm font-bold text-slate-800">Butuh Bantuan Guru</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 4 Pertanyaan Refleksi Terpandu -->
+          <div class="space-y-4">
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <label for="refl-1" class="block text-sm font-bold text-slate-800 mb-2">
+                1. Jelaskan dengan bahasamu sendiri hubungan antara sel, jaringan, organ, sistem organ, dan organisme!
+              </label>
+              <textarea id="refl-1" rows="3" placeholder="Tuliskan pemahamanmu di sini..." class="w-full p-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100 outline-none text-sm bg-white"></textarea>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <label for="refl-2" class="block text-sm font-bold text-slate-800 mb-2">
+                2. Mengapa sel tumbuhan memiliki dinding sel dan kloroplas sedangkan sel hewan tidak memilikinya? Apa maknanya bagi kehidupan masing-masing?
+              </label>
+              <textarea id="refl-2" rows="3" placeholder="Tuliskan jawabanmu di sini..." class="w-full p-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100 outline-none text-sm bg-white"></textarea>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <label for="refl-3" class="block text-sm font-bold text-slate-800 mb-2">
+                3. Bagian materi atau organel sel mana yang paling menarik bagimu, dan bagian mana yang masih terasa menantang?
+              </label>
+              <textarea id="refl-3" rows="2" placeholder="Contoh: Mitokondria karena menghasilkan energi ATP..." class="w-full p-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100 outline-none text-sm bg-white"></textarea>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <label for="refl-4" class="block text-sm font-bold text-slate-800 mb-2">
+                4. Apa rencana belajarmu selanjutnya agar semakin menguasai materi Organisasi Kehidupan?
+              </label>
+              <textarea id="refl-4" rows="2" placeholder="Contoh: Mengulang kembali perbandingan prokariotik & eukariotik serta berlatih soal..." class="w-full p-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100 outline-none text-sm bg-white"></textarea>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <button onclick="saveReflection()" class="px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-extrabold text-sm sm:text-base shadow transition cursor-pointer">
+              Simpan Refleksi Saya 💾
+            </button>
+          </div>
+
+          <!-- Ringkasan Refleksi Tersimpan -->
+          <div id="reflection-summary-box" class="hidden rounded-2xl bg-emerald-50/80 border-2 border-emerald-300 p-5 space-y-3">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <h3 class="font-display text-lg font-extrabold text-emerald-950">
+                ✅ Ringkasan Refleksi Tersimpan
+              </h3>
+              <span id="refl-saved-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-emerald-200 text-emerald-900"></span>
+            </div>
+            <div id="refl-summary-content" class="space-y-2 text-xs sm:text-sm text-slate-700"></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-4 px-4 sm:px-6 text-center text-xs sm:text-sm text-slate-500">
+      Media Pembelajaran Interaktif IPA Kelas 8 • <strong>Farida Andriana B.S</strong> — SMPN 1 Kelumpang Barat
+    </footer>
+  </div>
+
+  <!-- ==================== JAVASCRIPT APLIKASI ==================== -->
+  <script>
+    // Storage key untuk menyimpan sesi & progres siswa
+    const STORAGE_KEY = 'mpi_ipa8_organisasi_kehidupan_v1';
+
+    // Data Tingkatan Organisasi Kehidupan
+    const TINGKATAN_DATA = [
+      {
+        title: 'Sel — Unit Terkecil Penyusun Makhluk Hidup',
+        badge: 'Urutan 1 dari 5',
+        badgeClass: 'bg-sky-100 text-sky-800',
+        desc: 'Sel merupakan unit struktural dan fungsional terkecil yang menyusun tubuh makhluk hidup. Setiap sel mampu menjalankan proses kehidupan dasar seperti metabolisme dan pembelahan.',
+        hewan: 'Sel darah merah (eritrosit), sel saraf (neuron), sel otot polos.',
+        tumbuhan: 'Sel epidermis daun, sel parenkim, sel meristem.'
+      },
+      {
+        title: 'Jaringan — Kumpulan Sel Sejenis yang Sepakat Bekerja Sama',
+        badge: 'Urutan 2 dari 5',
+        badgeClass: 'bg-emerald-100 text-emerald-800',
+        desc: 'Jaringan terbentuk dari kumpulan sel-sel yang memiliki bentuk dan struktur serupa untuk melaksanakan fungsi tertentu secara bersama-sama.',
+        hewan: 'Jaringan epitel, jaringan otot, jaringan ikat, jaringan saraf.',
+        tumbuhan: 'Jaringan epidermis, jaringan parenkim, jaringan pengangkut (xilem & floem).'
+      },
+      {
+        title: 'Organ — Gabungan Berbagai Jaringan untuk Fungsi Spesifik',
+        badge: 'Urutan 3 dari 5',
+        badgeClass: 'bg-amber-100 text-amber-800',
+        desc: 'Organ tersusun atas beberapa macam jaringan yang bekerja sama melakukan tugas khusus di dalam tubuh makhluk hidup.',
+        hewan: 'Jantung, paru-paru, lambung, ginjal, otak.',
+        tumbuhan: 'Akar, batang, daun, bunga, buah.'
+      },
+      {
+        title: 'Sistem Organ — Kerja Sama Antar-Organ Menunjang Kehidupan',
+        badge: 'Urutan 4 dari 5',
+        badgeClass: 'bg-purple-100 text-purple-800',
+        desc: 'Sistem organ merupakan gabungan dari berbagai organ yang saling berinteraksi dan berkoordinasi untuk menjalankan fungsi vital tertentu.',
+        hewan: 'Sistem pencernaan, sistem pernapasan, sistem peredaran darah, sistem gerak.',
+        tumbuhan: 'Sistem transportasi air & zat hara, sistem pernapasan tumbuhan.'
+      },
+      {
+        title: 'Organisme — Individu Makhluk Hidup Utuh',
+        badge: 'Urutan 5 dari 5',
+        badgeClass: 'bg-lime-100 text-lime-800',
+        desc: 'Organisme adalah satu kesatuan makhluk hidup utuh yang terbentuk dari kerja sama serasi seluruh sistem organ di dalamnya.',
+        hewan: 'Kucing, ikan, burung, manusia.',
+        tumbuhan: 'Pohon mangga, tanaman padi, rumput teki.'
+      }
+    ];
+
+    // Data 12 Komponen Struktur Sel (Sesuai Infografik + Pelengkap Ribosom)
+    const ORGANELLES_DATA = [
+      { id: 1, name: 'Membran Sel', shortFunc: 'Mengatur keluar-masuk zat', desc: 'Lapisan pembatas bagian luar sel yang bersifat selektif permeabel untuk mengatur zat yang masuk dan keluar sel.' },
+      { id: 2, name: 'Sitoplasma', shortFunc: 'Tempat organel dan reaksi sel', desc: 'Cairan kental seperti gel di dalam sel tempat berbagai organel berada dan reaksi metabolisme sel berlangsung.' },
+      { id: 3, name: 'Nukleus', shortFunc: 'Menyimpan DNA dan mengendalikan aktivitas', desc: 'Pusat kendali sel yang menyimpan informasi genetik (DNA) dan mengatur seluruh aktivitas sel.' },
+      { id: 4, name: 'Nukleolus', shortFunc: 'Membentuk komponen ribosom', desc: 'Struktur di dalam nukleus yang berperan menyusun dan membentuk komponen penyusun ribosom.' },
+      { id: 5, name: 'Retikulum Endoplasma Kasar', shortFunc: 'Membantu membuat dan mengangkut protein', desc: 'Saluran membran berlekuk yang ditempeli ribosom di permukaannya untuk membantu sintesis dan pengangkutan protein.' },
+      { id: 6, name: 'Retikulum Endoplasma Halus', shortFunc: 'Sintesis lipid', desc: 'Saluran membran tanpa ribosom yang berfungsi mensintesis lipid (lemak/fosfolipid), metabolisme karbohidrat, dan detoksifikasi.' },
+      { id: 7, name: 'Badan Golgi', shortFunc: 'Memodifikasi dan mengemas zat', desc: 'Kantong pipih berlapis membran yang memodifikasi, menyortir, dan mengemas protein atau zat lain untuk didistribusikan.' },
+      { id: 8, name: 'Mitokondria', shortFunc: 'Menghasilkan energi (ATP)', desc: 'Tempat berlangsungnya respirasi seluler untuk menghasilkan energi berupa ATP bagi aktivitas sel.' },
+      { id: 9, name: 'Ribosom', shortFunc: 'Tempat sintesis protein', desc: 'Butiran kecil tempat berlangsungnya sintesis (pembentukan) protein; terdapat pada sel prokariotik maupun eukariotik.' },
+      { id: 10, name: 'Lisosom', shortFunc: 'Pencernaan intrasel', desc: 'Organel berisi enzim pencernaan yang mencerna zat sisa, bagian sel rusak, atau benda asing di dalam sel.' },
+      { id: 11, name: 'Vakuola', shortFunc: 'Penyimpanan', desc: 'Rongga bermembran untuk menyimpan air, cadangan makanan, atau zat sisa; berukuran besar (sentral) pada sel tumbuhan.' },
+      { id: 12, name: 'Kloroplas', shortFunc: 'Fotosintesis (pada tumbuhan)', desc: 'Organel berwarna hijau yang mengandung klorofil sebagai tempat berlangsungnya fotosintesis pada sel tumbuhan.' }
+    ];
+
+    // Data Game 1: Adu Cepat
+    const SPEED_QUESTIONS = [
+      { q: 'Urutan tingkatan organisasi kehidupan dari terkecil ke terbesar yang benar adalah...', opts: ['Sel → Jaringan → Organ → Sistem Organ → Organisme', 'Jaringan → Sel → Organ → Organisme → Sistem Organ', 'Sel → Organ → Jaringan → Sistem Organ → Organisme', 'Organ → Jaringan → Sel → Sistem Organ → Organisme'], ans: 0 },
+      { q: 'Organel sel yang berfungsi menghasilkan energi dalam bentuk ATP adalah...', opts: ['Badan Golgi', 'Mitokondria', 'Vakuola', 'Nukleolus'], ans: 1 },
+      { q: 'Ciri utama sel prokariotik dibandingkan sel eukariotik adalah...', opts: ['Memiliki kloroplas besar', 'Tidak memiliki inti sel sejati & organel bermembran', 'Selalu bersel banyak (multiseluler)', 'Memiliki nukleus berlapis ganda'], ans: 1 },
+      { q: 'Bagian yang membedakan sel tumbuhan sehingga bentuknya lebih kaku bersegi dan dapat berfotosintesis adalah...', opts: ['Sentriol & lisosom', 'Dinding sel, kloroplas & vakuola sentral besar', 'Hanya membran sel & sitoplasma', 'Nukleoid & flagela'], ans: 1 },
+      { q: 'Komponen di dalam nukleus yang bertugas membentuk komponen ribosom disebut...', opts: ['Nukleolus', 'RE Halus', 'Lisosom', 'Membran Sel'], ans: 0 },
+      { q: 'Pernyataan yang tepat mengenai sel hewan dan sel tumbuhan adalah...', opts: ['Keduanya adalah sel prokariotik', 'Sel hewan eukariotik, sel tumbuhan prokariotik', 'Keduanya sama-sama eukariotik', 'Keduanya memiliki dinding sel selulosa'], ans: 2 }
+    ];
+
+    // Data Game 2: Pilihan Gambar
+    const VISUAL_CHALLENGES = [
+      {
+        prompt: 'Menghasilkan energi (ATP) melalui respirasi seluler',
+        answerId: 'mito',
+        cards: [
+          { id: 'mito', title: 'Mitokondria', icon: '⚡', tag: 'Organel Energi', detail: 'Menghasilkan ATP' },
+          { id: 'kloro', title: 'Kloroplas', icon: '🌿', tag: 'Sel Tumbuhan', detail: 'Fotosintesis' },
+          { id: 'golgi', title: 'Badan Golgi', icon: '📦', tag: 'Pengemasan', detail: 'Modifikasi & kemas zat' },
+          { id: 'liso', title: 'Lisosom', icon: '🧪', tag: 'Pencernaan', detail: 'Pencernaan intrasel' }
+        ]
+      },
+      {
+        prompt: 'Bentuk lebih kaku (segi), memiliki dinding sel selulosa, kloroplas, dan vakuola sentral besar',
+        answerId: 'tumbuhan',
+        cards: [
+          { id: 'hewan', title: 'Sel Hewan', icon: '🐾', tag: 'Fleksibel', detail: 'Tanpa dinding sel & kloroplas' },
+          { id: 'tumbuhan', title: 'Sel Tumbuhan', icon: '🌱', tag: 'Bersegi Kaku', detail: 'Dinding sel & vakuola besar' },
+          { id: 'bakteri', title: 'Sel Prokariotik', icon: '🦠', tag: 'Nukleoid', detail: 'Tanpa inti sejati' },
+          { id: 'organ', title: 'Organ', icon: '🫀', tag: 'Tingkat 3', detail: 'Kumpulan jaringan' }
+        ]
+      },
+      {
+        prompt: 'Tidak memiliki inti sel sejati (DNA/nukleoid tidak dibungkus membran), contoh: Bakteri & Archaea',
+        answerId: 'prokariot',
+        cards: [
+          { id: 'eukariot', title: 'Sel Eukariotik', icon: '🔬', tag: 'Inti Bermembran', detail: 'Hewan, Tumbuhan, Jamur' },
+          { id: 'prokariot', title: 'Sel Prokariotik', icon: '🧫', tag: 'Tanpa Inti Sejati', detail: 'Bakteri & Archaea' },
+          { id: 'jaringan', title: 'Jaringan', icon: '🧵', tag: 'Tingkat 2', detail: 'Kumpulan sel sejenis' },
+          { id: 're_kasar', title: 'RE Kasar', icon: '🧬', tag: 'Protein', detail: 'Membuat & angkut protein' }
+        ]
+      },
+      {
+        prompt: 'Tempat fotosintesis pada tumbuhan hijau',
+        answerId: 'kloroplas',
+        cards: [
+          { id: 'vakuola', title: 'Vakuola', icon: '💧', tag: 'Penyimpanan', detail: 'Menyimpan air/zat' },
+          { id: 'kloroplas', title: 'Kloroplas', icon: '🍃', tag: 'Fotosintesis', detail: 'Mengubah cahaya jadi energi' },
+          { id: 'membran', title: 'Membran Sel', icon: '🛡️', tag: 'Gerbang Sel', detail: 'Keluar-masuk zat' },
+          { id: 'sito', title: 'Sitoplasma', icon: '🫧', tag: 'Cairan Sel', detail: 'Tempat organel & reaksi' }
+        ]
+      },
+      {
+        prompt: 'Memodifikasi dan mengemas zat/protein di dalam sel',
+        answerId: 'golgi',
+        cards: [
+          { id: 'golgi', title: 'Badan Golgi', icon: '🎁', tag: 'Sekresi & Kemas', detail: 'Modifikasi & kemas zat' },
+          { id: 're_halus', title: 'RE Halus', icon: '🧪', tag: 'Lipid', detail: 'Sintesis lipid' },
+          { id: 'nukleus', title: 'Nukleus', icon: '👑', tag: 'Pengendali', detail: 'Menyimpan DNA' },
+          { id: 'organisme', title: 'Organisme', icon: '🌳', tag: 'Tingkat 5', detail: 'Makhluk hidup utuh' }
+        ]
+      }
+    ];
+
+    // Data Game 3: Susun Puzzle Tingkatan Kehidupan
+    const PUZZLE_ITEMS = [
+      { id: 1, label: '1. Sel', sub: 'Unit terkecil' },
+      { id: 2, label: '2. Jaringan', sub: 'Sel sejenis' },
+      { id: 3, label: '3. Organ', sub: 'Kumpulan jaringan' },
+      { id: 4, label: '4. Sistem Organ', sub: 'Kerja sama organ' },
+      { id: 5, label: '5. Organisme', sub: 'Individu utuh' }
+    ];
+
+    // Data 10 Soal Pilihan Ganda
+    const MCQ_QUESTIONS = [
+      { id: 1, q: 'Tingkatan organisasi kehidupan yang berada tepat di antara Jaringan dan Sistem Organ adalah...', opts: ['Sel', 'Organ', 'Organisme', 'Populasi'], ans: 1, exp: 'Urutannya adalah: Sel → Jaringan → Organ → Sistem Organ → Organisme.' },
+      { id: 2, q: 'Fungsi utama membran sel adalah...', opts: ['Menghasilkan energi ATP', 'Mengatur keluar-masuk zat', 'Melakukan fotosintesis', 'Menyimpan air dalam jumlah besar'], ans: 1, exp: 'Membran sel mengatur keluar-masuknya zat dari dan ke dalam sel.' },
+      { id: 3, q: 'Bagian sel yang berfungsi menyimpan DNA dan mengendalikan seluruh aktivitas sel adalah...', opts: ['Sitoplasma', 'Nukleus', 'Lisosom', 'Vakuola'], ans: 1, exp: 'Nukleus (inti sel) menyimpan DNA dan mengendalikan aktivitas sel.' },
+      { id: 4, q: 'Struktur di dalam nukleus yang berperan membentuk komponen ribosom disebut...', opts: ['Nukleolus', 'Badan Golgi', 'RE Halus', 'Dinding sel'], ans: 0, exp: 'Nukleolus (anak inti) membentuk komponen penyusun ribosom.' },
+      { id: 5, q: 'Perbedaan fungsi Retikulum Endoplasma (RE) Kasar dan RE Halus yang tepat adalah...', opts: ['RE Kasar sintesis lipid, RE Halus sintesis protein', 'RE Kasar membantu membuat & mengangkut protein, RE Halus sintesis lipid', 'RE Kasar fotosintesis, RE Halus respirasi', 'Keduanya hanya untuk penyimpanan air'], ans: 1, exp: 'RE Kasar membantu membuat dan mengangkut protein, sedangkan RE Halus berperan dalam sintesis lipid.' },
+      { id: 6, q: 'Organel yang berperan memodifikasi dan mengemas zat serta organel pencernaan intrasel berturut-turut adalah...', opts: ['Badan Golgi dan Lisosom', 'Mitokondria dan Kloroplas', 'Ribosom dan Vakuola', 'Nukleus dan Sitoplasma'], ans: 0, exp: 'Badan Golgi memodifikasi dan mengemas zat, sedangkan Lisosom melakukan pencernaan intrasel.' },
+      { id: 7, q: 'Kelompok makhluk hidup berikut yang termasuk sel prokariotik adalah...', opts: ['Hewan dan Tumbuhan', 'Jamur dan Protista', 'Bakteri dan Archaea', 'Tumbuhan paku dan lumut'], ans: 2, exp: 'Bakteri dan Archaea merupakan organisme prokariotik karena tidak memiliki inti sel sejati.' },
+      { id: 8, q: 'Ciri yang dimiliki sel eukariotik adalah...', opts: ['Tidak memiliki membran inti dan organel bermembran', 'Memiliki inti sel yang dibungkus membran dan organel bermembran', 'Hanya ditemukan pada bakteri', 'Tidak memiliki ribosom'], ans: 1, exp: 'Sel eukariotik memiliki inti sel bermembran serta organel bermembran, dan umumnya lebih besar/kompleks.' },
+      { id: 9, q: 'Ciri khas sel tumbuhan yang membedakannya dari sel hewan adalah...', opts: ['Memiliki dinding sel (selulosa), kloroplas, dan vakuola sentral besar', 'Memiliki sentriol dan bentuk paling fleksibel', 'Tidak memiliki membran sel dan sitoplasma', 'Tidak memiliki mitokondria dan ribosom'], ans: 0, exp: 'Sel tumbuhan memiliki dinding sel selulosa, kloroplas (fotosintesis), dan vakuola sentral besar.' },
+      { id: 10, q: 'Persamaan yang dimiliki oleh sel hewan dan sel tumbuhan antara lain...', opts: ['Dinding sel dan kloroplas', 'Membran sel, sitoplasma, inti sel, mitokondria, ribosom, RE, dan badan golgi', 'Hanya nukleoid dan dinding sel', 'Vakuola sentral raksasa pada keduanya'], ans: 1, exp: 'Sel hewan dan tumbuhan sama-sama eukariotik dan memiliki membran sel, sitoplasma, inti sel, mitokondria, ribosom, RE, dan badan golgi.' }
+    ];
+
+    // Data 5 Soal Isian Singkat
+    const SHORT_QUESTIONS = [
+      { id: 1, q: 'Urutan organisasi kehidupan setelah "Organ" adalah sistem ...', accepts: ['organ', 'sistem organ'], exp: 'Setelah Organ adalah Sistem Organ, lalu Organisme.' },
+      { id: 2, q: 'Organel penghasil energi dalam bentuk ATP disebut ...', accepts: ['mitokondria'], exp: 'Mitokondria menghasilkan energi (ATP) melalui respirasi seluler.' },
+      { id: 3, q: 'Organel tempat berlangsungnya fotosintesis pada sel tumbuhan adalah ...', accepts: ['kloroplas'], exp: 'Kloroplas merupakan tempat fotosintesis pada tumbuhan.' },
+      { id: 4, q: 'Sel hewan dan sel tumbuhan sama-sama termasuk tipe sel ...', accepts: ['eukariotik', 'eukariot'], exp: 'Sel hewan dan sel tumbuhan sama-sama eukariotik (memiliki inti bermembran).' },
+      { id: 5, q: 'Bagian penyimpanan pada sel tumbuhan yang berukuran besar dan membantu menjaga kekakuan sel adalah vakuola ...', accepts: ['sentral', 'besar', 'vakuola sentral', 'vakuola sentral besar'], exp: 'Vakuola sentral besar menyimpan air dan membantu menjaga kekakuan sel tumbuhan.' }
+    ];
+
+    // State Aplikasi
+    let appState = {
+      session: null, // { nama, absen, kelas, player2 }
+      activeSection: 'beranda',
+      activeMateriTab: 'tingkatan',
+      activeGameTab: 'speed',
+      gamePlayerMode: 1,
+      scores: { p1: 0, p2: 0 },
+      reflection: {
+        mood: '',
+        q1: '',
+        q2: '',
+        q3: '',
+        q4: '',
+        savedAt: ''
+      }
+    };
+
+    // State runtime game
+    let speedState = { index: 0, timer: 12, intervalId: null, activePlayer: 1, locked: false };
+    let visualState = { index: 0, turn: 1, locked: false };
+    let puzzleState = { slots: [null, null, null, null, null], turn: 1 };
+
+    // ==================== INISIALISASI & STORAGE ====================
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          appState = {
+            ...appState,
+            ...parsed,
+            scores: { p1: 0, p2: 0, ...(parsed.scores || {}) },
+            reflection: { ...appState.reflection, ...(parsed.reflection || {}) }
+          };
+        }
+      } catch (err) {
+        console.error('Gagal memuat state dari localStorage:', err);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (err) {
+        console.error('Gagal menyimpan state ke localStorage:', err);
+      }
+    }
+
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      const colorMap = {
+        info: 'bg-slate-900 text-white border-slate-700',
+        success: 'bg-emerald-700 text-white border-emerald-500',
+        error: 'bg-rose-700 text-white border-rose-500'
+      };
+      toast.className = `pointer-events-auto px-4 py-3 rounded-2xl border shadow-xl text-sm font-semibold transition ${colorMap[type] || colorMap.info}`;
+      toast.textContent = message;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(8px)';
+        setTimeout(() => toast.remove(), 250);
+      }, 2800);
+    }
+
+    // ==================== LOGIN & NAVIGASI ====================
+    function bindLoginEvents() {
+      const form = document.getElementById('login-form');
+      const demoBtn = document.getElementById('btn-demo-fill');
+      const logoutBtn = document.getElementById('btn-logout');
+
+      demoBtn.addEventListener('click', () => {
+        document.getElementById('input-nama').value = 'Nadia Kusuma';
+        document.getElementById('input-absen').value = '12';
+        document.getElementById('input-kelas').value = 'VIII B';
+        document.getElementById('input-player2').value = 'Rafi Pratama';
+        document.getElementById('login-error').classList.add('hidden');
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nama = document.getElementById('input-nama').value.trim();
+        const absen = document.getElementById('input-absen').value.trim();
+        const kelas = document.getElementById('input-kelas').value.trim();
+        const player2 = document.getElementById('input-player2').value.trim();
+        const errEl = document.getElementById('login-error');
+
+        if (!nama || !absen) {
+          errEl.classList.remove('hidden');
+          return;
+        }
+
+        errEl.classList.add('hidden');
+        appState.session = { nama, absen, kelas, player2 };
+        appState.activeSection = 'beranda';
+        saveState();
+        enterMainApp();
+        showToast(`Selamat datang, ${nama} (Absen ${absen})!`, 'success');
+      });
+
+      logoutBtn.addEventListener('click', () => {
+        clearSpeedTimer();
+        appState.session = null;
+        saveState();
+        document.getElementById('view-main').classList.add('hidden');
+        document.getElementById('view-main').classList.remove('flex');
+        document.getElementById('view-login').classList.remove('hidden');
+        document.getElementById('input-nama').value = '';
+        document.getElementById('input-absen').value = '';
+      });
+    }
+
+    function enterMainApp() {
+      if (!appState.session) return;
+      document.getElementById('view-login').classList.add('hidden');
+      const mainEl = document.getElementById('view-main');
+      mainEl.classList.remove('hidden');
+      mainEl.classList.add('flex');
+
+      const { nama, absen, kelas } = appState.session;
+      const kelasText = kelas ? ` • Kelas ${kelas}` : '';
+      document.getElementById('header-student-greeting').textContent = `Halo, ${nama} (Absen ${absen})${kelasText}`;
+      document.getElementById('beranda-welcome-title').textContent = `Halo, ${nama}! Ayo Jelajahi Organisasi Kehidupan`;
+      document.getElementById('identitas-siswa-info').textContent = `${nama} — No. Absen ${absen}${kelasText}`;
+
+      updatePlayerLabels();
+      navigateTo(appState.activeSection || 'beranda');
+    }
+
+    function navigateTo(sectionName) {
+      appState.activeSection = sectionName;
+      saveState();
+
+      if (sectionName !== 'game') {
+        clearSpeedTimer();
+      } else if (appState.activeGameTab === 'speed') {
+        startSpeedCountdown();
+      }
+
+      document.querySelectorAll('.page-section').forEach((sec) => {
+        sec.classList.add('hidden');
+      });
+      const target = document.getElementById(`section-${sectionName}`);
+      if (target) target.classList.remove('hidden');
+
+      document.querySelectorAll('.nav-btn').forEach((btn) => {
+        const active = btn.dataset.nav === sectionName;
+        btn.className = `nav-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap cursor-pointer ${
+          active
+            ? 'bg-emerald-600 text-white shadow-sm'
+            : 'text-slate-600 hover:bg-slate-100'
+        }`;
+      });
+    }
+
+    // ==================== MATERI ====================
+    function initMateri() {
+      document.querySelectorAll('.materi-tab').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          switchMateriTab(btn.dataset.materiTab);
+        });
+      });
+
+      renderOrganelleGrid();
+      selectTingkatanDetail(0);
+      selectOrganelle(1);
+      switchMateriTab(appState.activeMateriTab || 'tingkatan');
+    }
+
+    function switchMateriTab(tabKey) {
+      appState.activeMateriTab = tabKey;
+      saveState();
+
+      document.querySelectorAll('.materi-tab').forEach((btn) => {
+        const active = btn.dataset.materiTab === tabKey;
+        btn.className = `materi-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer ${
+          active
+            ? 'bg-emerald-600 text-white shadow'
+            : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+        }`;
+      });
+
+      document.querySelectorAll('.materi-panel').forEach((panel) => {
+        panel.classList.add('hidden');
+      });
+      const activePanel = document.getElementById(`materi-${tabKey}`);
+      if (activePanel) activePanel.classList.remove('hidden');
+    }
+
+    function selectTingkatanDetail(idx) {
+      const item = TINGKATAN_DATA[idx] || TINGKATAN_DATA[0];
+      document.getElementById('tingkatan-detail-title').textContent = item.title;
+      const badge = document.getElementById('tingkatan-detail-badge');
+      badge.textContent = item.badge;
+      badge.className = `text-xs font-bold px-3 py-1 rounded-full self-start ${item.badgeClass}`;
+      document.getElementById('tingkatan-detail-desc').textContent = item.desc;
+      document.getElementById('tingkatan-detail-hewan').textContent = item.hewan;
+      document.getElementById('tingkatan-detail-tumbuhan').textContent = item.tumbuhan;
+    }
+
+    function renderOrganelleGrid() {
+      const grid = document.getElementById('organelle-list-grid');
+      grid.innerHTML = ORGANELLES_DATA.map((org) => `
+        <button
+          type="button"
+          id="org-btn-${org.id}"
+          onclick="selectOrganelle(${org.id})"
+          class="touch-card text-left p-3.5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-400 transition cursor-pointer"
+        >
+          <div class="flex items-center gap-2.5">
+            <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-800 font-extrabold text-xs flex items-center justify-center shrink-0">
+              ${org.id}
+            </span>
+            <span class="font-display font-bold text-sm text-slate-900">${org.name}</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-1.5 pl-9">${org.shortFunc}</p>
+        </button>
+      `).join('');
+    }
+
+    function selectOrganelle(id) {
+      const org = ORGANELLES_DATA.find((item) => item.id === id) || ORGANELLES_DATA[0];
+      document.getElementById('organelle-badge').textContent = `Komponen #${org.id}`;
+      document.getElementById('organelle-title').textContent = org.name;
+      document.getElementById('organelle-func').textContent = `Fungsi utama: ${org.shortFunc}`;
+      document.getElementById('organelle-desc').textContent = org.desc;
+
+      ORGANELLES_DATA.forEach((item) => {
+        const btn = document.getElementById(`org-btn-${item.id}`);
+        if (!btn) return;
+        if (item.id === org.id) {
+          btn.className = 'touch-card text-left p-3.5 rounded-2xl border-2 border-emerald-600 bg-emerald-50/70 shadow-sm transition cursor-pointer';
+        } else {
+          btn.className = 'touch-card text-left p-3.5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-400 transition cursor-pointer';
+        }
+      });
+    }
+
+    // ==================== GAME EDUKATIF (1P & 2P LAYAR PID) ====================
+    function initGames() {
+      updatePlayerLabels();
+      setGamePlayerMode(appState.gamePlayerMode || 1);
+      switchGameTab(appState.activeGameTab || 'speed');
+      initSpeedGame();
+      initVisualGame();
+      initPuzzleGame();
+    }
+
+    function updatePlayerLabels() {
+      const p1Name = appState.session?.nama ? `${appState.session.nama} (P1)` : 'Pemain 1';
+      const p2Name = appState.session?.player2 ? `${appState.session.player2} (P2)` : 'Pemain 2';
+      document.getElementById('p1-label').textContent = p1Name;
+      document.getElementById('p2-label').textContent = p2Name;
+      document.getElementById('p1-score').textContent = appState.scores.p1;
+      document.getElementById('p2-score').textContent = appState.scores.p2;
+    }
+
+    function addScore(player, pts) {
+      if (player === 2 && appState.gamePlayerMode === 2) {
+        appState.scores.p2 += pts;
+      } else {
+        appState.scores.p1 += pts;
+      }
+      saveState();
+      updatePlayerLabels();
+    }
+
+    function setGamePlayerMode(mode) {
+      appState.gamePlayerMode = mode;
+      saveState();
+
+      const btn1 = document.getElementById('mode-1p-btn');
+      const btn2 = document.getElementById('mode-2p-btn');
+      const p2Card = document.getElementById('p2-score-card');
+      const buzzer2p = document.getElementById('speed-2p-buzzer');
+
+      if (mode === 2) {
+        btn2.className = 'px-4 py-2.5 rounded-xl text-sm font-extrabold bg-rose-600 text-white shadow transition cursor-pointer';
+        btn1.className = 'px-4 py-2.5 rounded-xl text-sm font-extrabold text-slate-600 hover:bg-slate-200 transition cursor-pointer';
+        p2Card.classList.remove('hidden');
+        buzzer2p.classList.remove('hidden');
+        buzzer2p.classList.add('grid');
+        speedState.activePlayer = null; // Menunggu klaim tombol di 2P
+      } else {
+        btn1.className = 'px-4 py-2.5 rounded-xl text-sm font-extrabold bg-emerald-600 text-white shadow transition cursor-pointer';
+        btn2.className = 'px-4 py-2.5 rounded-xl text-sm font-extrabold text-slate-600 hover:bg-slate-200 transition cursor-pointer';
+        p2Card.classList.add('hidden');
+        buzzer2p.classList.add('hidden');
+        buzzer2p.classList.remove('grid');
+        speedState.activePlayer = 1;
+      }
+      updateTurnBadges();
+    }
+
+    function updateTurnBadges() {
+      const p1Name = appState.session?.nama || 'Pemain 1';
+      const p2Name = appState.session?.player2 || 'Pemain 2';
+
+      if (appState.gamePlayerMode === 1) {
+        document.getElementById('visual-turn-badge').textContent = `Mode 1 Player • ${p1Name}`;
+        document.getElementById('puzzle-turn-badge').textContent = `Mode 1 Player • ${p1Name}`;
+        document.getElementById('p1-status-text').textContent = 'Mode 1 Pemain Aktif';
+      } else {
+        const vTurnName = visualState.turn === 1 ? p1Name : p2Name;
+        const zTurnName = puzzleState.turn === 1 ? p1Name : p2Name;
+        document.getElementById('visual-turn-badge').textContent = `Giliran: ${vTurnName}`;
+        document.getElementById('puzzle-turn-badge').textContent = `Giliran: ${zTurnName}`;
+        document.getElementById('p1-status-text').textContent = speedState.activePlayer === 1 ? 'Sedang menjawab!' : 'Siap klaim di PID';
+        document.getElementById('p2-status-text').textContent = speedState.activePlayer === 2 ? 'Sedang menjawab!' : 'Siap klaim di PID';
+      }
+    }
+
+    function switchGameTab(tabKey) {
+      appState.activeGameTab = tabKey;
+      saveState();
+
+      document.querySelectorAll('.game-tab-btn').forEach((btn) => {
+        const active = btn.dataset.gameTab === tabKey;
+        btn.className = `game-tab-btn p-4 rounded-2xl border-2 text-left transition cursor-pointer ${
+          active
+            ? 'border-emerald-600 bg-emerald-50/70 shadow-sm'
+            : 'border-slate-200 bg-white hover:border-slate-300'
+        }`;
+      });
+
+      document.querySelectorAll('.game-panel').forEach((panel) => panel.classList.add('hidden'));
+      document.getElementById(`game-panel-${tabKey}`).classList.remove('hidden');
+
+      if (tabKey === 'speed' && appState.activeSection === 'game') {
+        startSpeedCountdown();
+      } else {
+        clearSpeedTimer();
+      }
+    }
+
+    // --- Game 1: Adu Cepat ---
+    function clearSpeedTimer() {
+      if (speedState.intervalId) {
+        clearInterval(speedState.intervalId);
+        speedState.intervalId = null;
+      }
+    }
+
+    function initSpeedGame() {
+      clearSpeedTimer();
+      speedState.index = 0;
+      renderSpeedQuestion();
+    }
+
+    function renderSpeedQuestion() {
+      clearSpeedTimer();
+      speedState.locked = false;
+      speedState.timer = 12;
+      speedState.activePlayer = appState.gamePlayerMode === 2 ? null : 1;
+
+      const qObj = SPEED_QUESTIONS[speedState.index % SPEED_QUESTIONS.length];
+      document.getElementById('speed-round-info').textContent = `Ronde ${(speedState.index % SPEED_QUESTIONS.length) + 1} dari ${SPEED_QUESTIONS.length}`;
+      document.getElementById('speed-question-text').textContent = qObj.q;
+      document.getElementById('speed-timer-badge').textContent = `⏱️ ${speedState.timer}s`;
+
+      const fb = document.getElementById('speed-feedback');
+      fb.classList.add('hidden');
+
+      const optsEl = document.getElementById('speed-options');
+      const canClickDirectly = appState.gamePlayerMode === 1;
+
+      optsEl.innerHTML = qObj.opts.map((opt, i) => `
+        <button
+          type="button"
+          onclick="answerSpeed(${i})"
+          class="speed-opt-btn p-4 rounded-2xl border-2 text-left font-bold text-sm sm:text-base transition cursor-pointer ${
+            canClickDirectly
+              ? 'bg-white border-slate-200 hover:border-amber-500 text-slate-800'
+              : 'bg-slate-100 border-slate-200 text-slate-500'
+          }"
+        >
+          <span class="inline-block w-7 h-7 rounded-lg bg-amber-100 text-amber-900 font-extrabold text-xs text-center leading-7 mr-2.5">
+            ${['A', 'B', 'C', 'D'][i]}
+          </span>
+          <span>${opt}</span>
+        </button>
+      `).join('');
+
+      updateTurnBadges();
+      if (appState.activeSection === 'game' && appState.activeGameTab === 'speed') {
+        startSpeedCountdown();
+      }
+    }
+
+    function startSpeedCountdown() {
+      clearSpeedTimer();
+      speedState.intervalId = setInterval(() => {
+        if (speedState.locked) return;
+        speedState.timer -= 1;
+        document.getElementById('speed-timer-badge').textContent = `⏱️ ${Math.max(0, speedState.timer)}s`;
+        if (speedState.timer <= 0) {
+          clearSpeedTimer();
+          speedState.locked = true;
+          const fb = document.getElementById('speed-feedback');
+          fb.className = 'p-4 rounded-2xl text-sm font-semibold bg-amber-100 text-amber-950 border border-amber-300';
+          fb.textContent = 'Waktu habis pada ronde ini! Lanjut ke ronde berikutnya...';
+          fb.classList.remove('hidden');
+          setTimeout(() => {
+            speedState.index += 1;
+            renderSpeedQuestion();
+          }, 1500);
+        }
+      }, 1000);
+    }
+
+    function claimSpeedTurn(playerNum) {
+      if (appState.gamePlayerMode !== 2 || speedState.locked || speedState.activePlayer !== null) return;
+      speedState.activePlayer = playerNum;
+      updateTurnBadges();
+      document.querySelectorAll('.speed-opt-btn').forEach((btn) => {
+        btn.className = 'speed-opt-btn p-4 rounded-2xl border-2 bg-white border-slate-300 hover:border-emerald-500 text-slate-900 font-bold text-sm sm:text-base text-left transition cursor-pointer';
+      });
+      const who = playerNum === 1 ? (appState.session?.nama || 'Pemain 1') : (appState.session?.player2 || 'Pemain 2');
+      showToast(`${who} mengklaim giliran menjawab!`, 'info');
+    }
+
+    function answerSpeed(choiceIdx) {
+      if (speedState.locked) return;
+      if (appState.gamePlayerMode === 2 && speedState.activePlayer === null) {
+        showToast('Tekan tombol "Klaim Jawab" Pemain 1 atau Pemain 2 terlebih dahulu!', 'error');
+        return;
+      }
+
+      speedState.locked = true;
+      clearSpeedTimer();
+
+      const qObj = SPEED_QUESTIONS[speedState.index % SPEED_QUESTIONS.length];
+      const activeP = speedState.activePlayer || 1;
+      const pName = activeP === 1 ? (appState.session?.nama || 'Pemain 1') : (appState.session?.player2 || 'Pemain 2');
+      const fb = document.getElementById('speed-feedback');
+
+      if (choiceIdx === qObj.ans) {
+        const earned = 10 + Math.max(0, speedState.timer);
+        addScore(activeP, earned);
+        fb.className = 'p-4 rounded-2xl text-sm font-bold bg-emerald-100 text-emerald-950 border border-emerald-300';
+        fb.textContent = `Benar! ${pName} mendapat +${earned} poin.`;
+      } else {
+        const penalty = appState.gamePlayerMode === 2 ? 5 : 0;
+        if (penalty > 0) addScore(activeP, -penalty);
+        fb.className = 'p-4 rounded-2xl text-sm font-bold bg-rose-100 text-rose-950 border border-rose-300';
+        fb.textContent = `Kurang tepat! Jawaban benar: "${qObj.opts[qObj.ans]}".`;
+      }
+      fb.classList.remove('hidden');
+
+      setTimeout(() => {
+        speedState.index += 1;
+        renderSpeedQuestion();
+      }, 1650);
+    }
+
+    // --- Game 2: Pilihan Gambar ---
+    function initVisualGame() {
+      visualState.index = 0;
+      visualState.turn = 1;
+      renderVisualChallenge();
+    }
+
+    function renderVisualChallenge() {
+      visualState.locked = false;
+      const item = VISUAL_CHALLENGES[visualState.index % VISUAL_CHALLENGES.length];
+      document.getElementById('visual-round-info').textContent = `Tantangan ${(visualState.index % VISUAL_CHALLENGES.length) + 1} dari ${VISUAL_CHALLENGES.length}`;
+      document.getElementById('visual-prompt-text').textContent = item.prompt;
+      document.getElementById('visual-feedback').classList.add('hidden');
+      updateTurnBadges();
+
+      const grid = document.getElementById('visual-cards-grid');
+      grid.innerHTML = item.cards.map((card) => `
+        <button
+          type="button"
+          onclick="chooseVisualCard('${card.id}')"
+          class="touch-card p-4 rounded-2xl border-2 border-slate-200 bg-white hover:border-emerald-500 text-left flex flex-col justify-between gap-3 transition cursor-pointer"
+        >
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-3xl mb-3">
+              ${card.icon}
+            </div>
+            <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700">${card.tag}</span>
+            <h4 class="font-display font-extrabold text-base text-slate-900 mt-1.5">${card.title}</h4>
+          </div>
+          <p class="text-xs text-slate-600 border-t border-slate-100 pt-2">${card.detail}</p>
+        </button>
+      `).join('');
+    }
+
+    function chooseVisualCard(cardId) {
+      if (visualState.locked) return;
+      visualState.locked = true;
+
+      const item = VISUAL_CHALLENGES[visualState.index % VISUAL_CHALLENGES.length];
+      const currentPlayer = appState.gamePlayerMode === 2 ? visualState.turn : 1;
+      const pName = currentPlayer === 1 ? (appState.session?.nama || 'Pemain 1') : (appState.session?.player2 || 'Pemain 2');
+      const fb = document.getElementById('visual-feedback');
+
+      if (cardId === item.answerId) {
+        addScore(currentPlayer, 15);
+        fb.className = 'p-4 rounded-2xl text-sm font-bold bg-emerald-100 text-emerald-950 border border-emerald-300';
+        fb.textContent = `Tepat sekali! ${pName} mendapatkan +15 poin.`;
+      } else {
+        const rightCard = item.cards.find((c) => c.id === item.answerId);
+        fb.className = 'p-4 rounded-2xl text-sm font-bold bg-rose-100 text-rose-950 border border-rose-300';
+        fb.textContent = `Belum tepat. Kartu yang sesuai adalah "${rightCard.title}" (${rightCard.detail}).`;
+      }
+      fb.classList.remove('hidden');
+
+      if (appState.gamePlayerMode === 2) {
+        visualState.turn = visualState.turn === 1 ? 2 : 1;
+      }
+
+      setTimeout(() => {
+        visualState.index += 1;
+        renderVisualChallenge();
+      }, 1600);
+    }
+
+    // --- Game 3: Susun Puzzle ---
+    function initPuzzleGame() {
+      puzzleState.slots = [null, null, null, null, null];
+      renderPuzzleBoard();
+      document.getElementById('puzzle-feedback').classList.add('hidden');
+      updateTurnBadges();
+    }
+
+    function clearPuzzleSlots() {
+      puzzleState.slots = [null, null, null, null, null];
+      renderPuzzleBoard();
+      document.getElementById('puzzle-feedback').classList.add('hidden');
+    }
+
+    function renderPuzzleBoard() {
+      const slotsEl = document.getElementById('puzzle-slots');
+      const poolEl = document.getElementById('puzzle-pool');
+
+      slotsEl.innerHTML = puzzleState.slots.map((placedId, idx) => {
+        const item = PUZZLE_ITEMS.find((p) => p.id === placedId);
+        return `
+          <button
+            type="button"
+            onclick="removeFromPuzzleSlot(${idx})"
+            class="min-h-[96px] p-3.5 rounded-2xl border-2 border-dashed flex flex-col items-center justify-center text-center transition cursor-pointer ${
+              item
+                ? 'border-purple-600 bg-purple-50 text-purple-950'
+                : 'border-slate-300 bg-white text-slate-400 hover:border-purple-400'
+            }"
+          >
+            <span class="text-[11px] font-extrabold uppercase tracking-wide mb-1">Posisi ${idx + 1}</span>
+            ${
+              item
+                ? `<span class="font-display font-extrabold text-sm">${item.label}</span><span class="text-[11px] text-purple-700">${item.sub}</span>`
+                : `<span class="text-xs font-semibold">Kosong (Klik isi)</span>`
+            }
+          </button>
+        `;
+      }).join('');
+
+      // Urutan potongan diacak deterministik/semi-acak
+      const shuffledIds = [3, 1, 5, 2, 4];
+      poolEl.innerHTML = shuffledIds.map((id) => {
+        const item = PUZZLE_ITEMS.find((p) => p.id === id);
+        const used = puzzleState.slots.includes(id);
+        return `
+          <button
+            type="button"
+            ${used ? 'disabled' : ''}
+            onclick="placePuzzleItem(${id})"
+            class="p-3.5 rounded-2xl border-2 text-left transition ${
+              used
+                ? 'border-slate-200 bg-slate-100 text-slate-400 opacity-50 cursor-not-allowed'
+                : 'border-purple-200 bg-white hover:border-purple-600 text-slate-900 shadow-sm cursor-pointer'
+            }"
+          >
+            <p class="font-display font-extrabold text-sm">${item.label}</p>
+            <p class="text-xs text-slate-500 mt-0.5">${item.sub}</p>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function placePuzzleItem(itemId) {
+      const emptyIdx = puzzleState.slots.findIndex((s) => s === null);
+      if (emptyIdx === -1) {
+        showToast('Semua 5 posisi puzzle sudah terisi! Klik slot untuk melepas atau periksa susunan.', 'info');
+        return;
+      }
+      puzzleState.slots[emptyIdx] = itemId;
+      renderPuzzleBoard();
+    }
+
+    function removeFromPuzzleSlot(slotIdx) {
+      if (puzzleState.slots[slotIdx] === null) return;
+      puzzleState.slots[slotIdx] = null;
+      renderPuzzleBoard();
+    }
+
+    function checkPuzzleOrder() {
+      const fb = document.getElementById('puzzle-feedback');
+      if (puzzleState.slots.some((s) => s === null)) {
+        fb.className = 'p-4 rounded-2xl text-sm font-bold bg-amber-100 text-amber-950 border border-amber-300';
+        fb.textContent = 'Lengkapi semua 5 posisi puzzle terlebih dahulu sebelum memeriksa!';
+        fb.classList.remove('hidden');
+        return;
+      }
+
+      const correctOrder = [1, 2, 3, 4, 5];
+      const isCorrect = puzzleState.slots.every((val, idx) => val === correctOrder[idx]);
+      const currentPlayer = appState.gamePlayerMode === 2 ? puzzleState.turn : 1;
+      const pName = currentPlayer === 1 ? (appState.session?.nama || 'Pemain 1') : (appState.session?.player2 || 'Pemain 2');
+
+      if (isCorrect) {
+        addScore(currentPlayer, 25);
+        fb.className = 'p-4 rounded-2xl text-sm font-bold bg-emerald-100 text-emerald-950 border border-emerald-300';
+        fb.textContent = `Luar biasa! ${pName} menyusun Sel → Jaringan → Organ → Sistem Organ → Organisme dengan tepat (+25 poin).`;
+      } else {
+        fb.className = 'p-4 rounded-2xl text-sm font-bold bg-rose-100 text-rose-950 border border-rose-300';
+        fb.textContent = 'Urutan belum tepat. Ingat alurnya: Sel → Jaringan → Organ → Sistem Organ → Organisme.';
+      }
+      fb.classList.remove('hidden');
+
+      if (appState.gamePlayerMode === 2) {
+        puzzleState.turn = puzzleState.turn === 1 ? 2 : 1;
+        updateTurnBadges();
+      }
+    }
+
+    // ==================== SOAL LATIHAN (10 PILGAN + 5 ISIAN) ====================
+    function renderQuiz() {
+      const mcqContainer = document.getElementById('mcq-container');
+      mcqContainer.innerHTML = MCQ_QUESTIONS.map((q, idx) => `
+        <div class="p-4 sm:p-5 rounded-2xl border border-slate-200 bg-slate-50/50 space-y-3">
+          <p class="font-bold text-sm sm:text-base text-slate-900">
+            ${idx + 1}. ${q.q}
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${q.opts.map((opt, oIdx) => `
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 hover:border-emerald-400 cursor-pointer text-xs sm:text-sm font-medium text-slate-800">
+                <input type="radio" name="mcq-${q.id}" value="${oIdx}" class="w-4 h-4 accent-emerald-600" />
+                <span><strong>${['A', 'B', 'C', 'D'][oIdx]}.</strong> ${opt}</span>
+              </label>
+            `).join('')}
+          </div>
+          <div id="mcq-exp-${q.id}" class="hidden p-3 rounded-xl text-xs sm:text-sm"></div>
+        </div>
+      `).join('');
+
+      const shortContainer = document.getElementById('short-container');
+      shortContainer.innerHTML = SHORT_QUESTIONS.map((q, idx) => `
+        <div class="p-4 sm:p-5 rounded-2xl border border-slate-200 bg-slate-50/50 space-y-2.5">
+          <label for="short-input-${q.id}" class="block font-bold text-sm sm:text-base text-slate-900">
+            ${idx + 1}. ${q.q}
+          </label>
+          <input
+            type="text"
+            id="short-input-${q.id}"
+            placeholder="Ketik jawaban singkatmu..."
+            class="w-full sm:max-w-md px-4 py-2.5 rounded-xl border-2 border-slate-200 focus:border-sky-600 focus:ring-4 focus:ring-sky-100 outline-none text-sm font-medium bg-white"
+          />
+          <div id="short-exp-${q.id}" class="hidden p-3 rounded-xl text-xs sm:text-sm"></div>
+        </div>
+      `).join('');
+    }
+
+    function normalizeAnswer(str) {
+      return (str || '')
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function gradeQuiz() {
+      let correctCount = 0;
+
+      // Nilai 10 Pilihan Ganda
+      MCQ_QUESTIONS.forEach((q) => {
+        const checked = document.querySelector(`input[name="mcq-${q.id}"]:checked`);
+        const expEl = document.getElementById(`mcq-exp-${q.id}`);
+        const userAns = checked ? Number(checked.value) : -1;
+        const isRight = userAns === q.ans;
+        if (isRight) correctCount += 1;
+
+        expEl.className = `p-3 rounded-xl text-xs sm:text-sm font-medium ${
+          isRight
+            ? 'bg-emerald-100 text-emerald-950 border border-emerald-300'
+            : 'bg-rose-100 text-rose-950 border border-rose-300'
+        }`;
+        expEl.textContent = `${isRight ? '✓ Benar!' : `✗ Kurang tepat (Jawaban: ${['A', 'B', 'C', 'D'][q.ans]}. ${q.opts[q.ans]}).`} ${q.exp}`;
+        expEl.classList.remove('hidden');
+      });
+
+      // Nilai 5 Isian Singkat
+      SHORT_QUESTIONS.forEach((q) => {
+        const inputEl = document.getElementById(`short-input-${q.id}`);
+        const expEl = document.getElementById(`short-exp-${q.id}`);
+        const normUser = normalizeAnswer(inputEl.value);
+        const isRight = normUser.length > 0 && q.accepts.some((acc) => normalizeAnswer(acc) === normUser);
+        if (isRight) correctCount += 1;
+
+        expEl.className = `p-3 rounded-xl text-xs sm:text-sm font-medium ${
+          isRight
+            ? 'bg-emerald-100 text-emerald-950 border border-emerald-300'
+            : 'bg-rose-100 text-rose-950 border border-rose-300'
+        }`;
+        expEl.textContent = `${isRight ? '✓ Benar!' : `✗ Jawaban acuan: "${q.accepts[q.accepts.length - 1]}".`} ${q.exp}`;
+        expEl.classList.remove('hidden');
+      });
+
+      const scoreOutOf100 = Math.round((correctCount / 15) * 100);
+      const banner = document.getElementById('quiz-score-banner');
+      document.getElementById('quiz-score-text').textContent = `${correctCount} / 15 Benar (Nilai ${scoreOutOf100})`;
+      banner.classList.remove('hidden');
+      document.getElementById('beranda-quiz-status').textContent = `Nilai terakhir: ${correctCount}/15 (${scoreOutOf100})`;
+
+      showToast(`Latihan selesai dikoreksi! Skor kamu: ${correctCount}/15 (Nilai ${scoreOutOf100})`, 'success');
+    }
+
+    function resetQuiz() {
+      renderQuiz();
+      document.getElementById('quiz-score-banner').classList.add('hidden');
+      showToast('Jawaban latihan telah direset.', 'info');
+    }
+
+    // ==================== REFLEKSI ====================
+    function initReflection() {
+      const r = appState.reflection || {};
+      document.getElementById('refl-1').value = r.q1 || '';
+      document.getElementById('refl-2').value = r.q2 || '';
+      document.getElementById('refl-3').value = r.q3 || '';
+      document.getElementById('refl-4').value = r.q4 || '';
+
+      if (r.mood) {
+        document.querySelectorAll('.mood-btn').forEach((btn) => {
+          if (btn.dataset.mood === r.mood) {
+            btn.classList.add('border-emerald-600', 'bg-emerald-50');
+          }
+        });
+      }
+
+      if (r.savedAt) {
+        renderReflectionSummary();
+      }
+    }
+
+    function selectMood(btnEl) {
+      appState.reflection.mood = btnEl.dataset.mood;
+      document.querySelectorAll('.mood-btn').forEach((btn) => {
+        btn.classList.remove('border-emerald-600', 'bg-emerald-50');
+        btn.classList.add('border-slate-200');
+      });
+      btnEl.classList.remove('border-slate-200');
+      btnEl.classList.add('border-emerald-600', 'bg-emerald-50');
+      saveState();
+    }
+
+    function saveReflection() {
+      const q1 = document.getElementById('refl-1').value.trim();
+      const q2 = document.getElementById('refl-2').value.trim();
+      const q3 = document.getElementById('refl-3').value.trim();
+      const q4 = document.getElementById('refl-4').value.trim();
+
+      if (!q1 && !q2 && !q3 && !q4) {
+        showToast('Tuliskan minimal satu jawaban refleksi terlebih dahulu ya!', 'error');
+        return;
+      }
+
+      appState.reflection = {
+        ...appState.reflection,
+        q1,
+        q2,
+        q3,
+        q4,
+        savedAt: new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
+      };
+      saveState();
+      renderReflectionSummary();
+      showToast('Refleksi belajarmu berhasil disimpan!', 'success');
+    }
+
+    function renderReflectionSummary() {
+      const r = appState.reflection;
+      const box = document.getElementById('reflection-summary-box');
+      const content = document.getElementById('refl-summary-content');
+      const badge = document.getElementById('refl-saved-badge');
+
+      badge.textContent = `${r.mood || 'Tercatat'} • ${r.savedAt}`;
+      content.innerHTML = `
+        <p><strong>1. Sel → Organisme:</strong> ${r.q1 || '-'}</p>
+        <p><strong>2. Sel Hewan vs Tumbuhan:</strong> ${r.q2 || '-'}</p>
+        <p><strong>3. Menarik / Menantang:</strong> ${r.q3 || '-'}</p>
+        <p><strong>4. Rencana Belajar:</strong> ${r.q4 || '-'}</p>
+      `;
+      box.classList.remove('hidden');
+    }
+
+    // ==================== BOOTSTRAP ====================
+    window.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      bindLoginEvents();
+      initMateri();
+      initGames();
+      renderQuiz();
+      initReflection();
+
+      if (appState.session && appState.session.nama && appState.session.absen) {
+        enterMainApp();
+      }
+    });
+  </script>
+</body>
+</html>
